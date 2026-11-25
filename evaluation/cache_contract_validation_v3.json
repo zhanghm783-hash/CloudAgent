@@ -1,0 +1,16 @@
+{
+  "cases": 32,
+  "cases_sha256": "42763975b298ae6e2c55b6bb277c42dbb766143b04c75a77b5ab1beaf6968bb2",
+  "composition": {
+    "exact_controls_reused": 4,
+    "new_paraphrases": 12,
+    "new_negatives": 16
+  },
+  "scope": "Final fresh AI-authored diagnostic set after development on v1 and exposed v2; AI knows task and fixes; not external blind validation or production traffic",
+  "locked_before_scores": {
+    "cosine_similarity": 0.65,
+    "candidate_margin": 0.1,
+    "exception_bypass": true
+  },
+  "cache_sha256": "56711c9e34d183712279833f1c964960f997881b02fcb14c05f7a3ccfa35a974"
+}

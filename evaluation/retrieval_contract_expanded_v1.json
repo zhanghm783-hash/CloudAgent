@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-11-24T08:13:59.271393+00:00",
+  "answerable_n": 80,
+  "unanswerable_diagnostic_n": 12,
+  "fact_groups": 60,
+  "cases_sha256": "9728ddb0ef2a263381ddd720aa50ef60a02e8fea61617960796230068d590306",
+  "scope": "Fresh AI-authored synthetic fixed holdout; no optimization after viewing outputs; 80 questions reuse 60 source fact groups and are not 80 independent facts; no production distribution assumption",
+  "corpus": "Existing six approved mock Markdown documents, 41 chunks, existing original graph, no new corpus or external material",
+  "vector": "Original tool, k=3, first 3000 characters",
+  "hybrid": "Same vector query first 1500 + original tool captured graph query and actual rows first 1500; marker excluded; identical to earlier experiment",
+  "grading": "Every required source evidence anchor must be in evaluated context after stripping whitespace/Markdown. Predeclared graph entity/property equivalence accepted only from actual returned row fully inside budget; Cypher question text or graph model narrative alone never evidence. Structural projections require exact entity in query, one unambiguous projected row. Missing any required fact is failure. Equivalent evidence needing manual review is retained separately, no automatic relabeling.",
+  "unanswerable": "Diagnostic only, excluded from hit-rate numerator and denominator; retrieval tools have no implemented answer refusal; no final response generation or refusal accuracy claim",
+  "source_sha256": {
+    "agent/tools/vector_tool.py": "5c2e8d3e5410cbb39046633c7d21904458afd18d1d6259b8c7d0b93f49339717",
+    "agent/tools/graph_tool.py": "af3fd61b2285df231305e09699e6d1ba4e5c642bcbaf6e66ea94ab8298d0867a"
+  },
+  "facts_sha256": "f62ea4cedab37e72460782742a480881c554da71db29a0721b83932a065385b9",
+  "model": "qwen-plus",
+  "embedding": "text-embedding-v2",
+  "max_estimated_rmb": 0.9,
+  "retries": 0,
+  "concurrency": 2
+}

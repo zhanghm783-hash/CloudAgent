@@ -1,0 +1,41 @@
+{
+  "variant": "working",
+  "caseset": "validation_v2",
+  "model": "qwen-plus",
+  "cases_sha256": "af738d35f4c79b4df39f79334526e01efcdabf1a3aa1e5ca1ac5f94cd47e9131",
+  "scheduled": 30,
+  "executed": 30,
+  "correct": 30,
+  "errors": 0,
+  "accuracy_over_all_scheduled": 1.0,
+  "input_tokens": 13584,
+  "output_tokens": 78,
+  "conservative_estimated_rmb": 0.0114912,
+  "dependency_versions": {
+    "langchain-openai": "1.8.5",
+    "langchain-core": "1.8.4",
+    "langgraph": "1.2.24"
+  },
+  "by_category": {
+    "billing_agent": {
+      "count": 6,
+      "correct": 6
+    },
+    "finops": {
+      "count": 6,
+      "correct": 6
+    },
+    "product_agent": {
+      "count": 6,
+      "correct": 6
+    },
+    "promotion_agent": {
+      "count": 6,
+      "correct": 6
+    },
+    "recommendation_agent": {
+      "count": 6,
+      "correct": 6
+    }
+  }
+}

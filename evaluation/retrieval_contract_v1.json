@@ -1,0 +1,11 @@
+{
+  "n": 16,
+  "cases_sha256": "10845b3945e69bdbd44f2af79f19be159826966d753408feb0d2f5b6b95ac7ee",
+  "metric": "All requested facts supported in retrieval context / all questions; gold quote is minimum evidence anchor, full source governs remaining requested facts",
+  "scope": "AI-curated 16-question diagnostic dataset; not an independent production benchmark",
+  "vector": "original query_vector_db, k=3, first 3000 characters",
+  "hybrid": "original vector tool k=3 first 1500 characters plus original graph tool first 1500 characters; always call both, no learned fusion",
+  "context_budget_chars_per_arm": 3000,
+  "grading": "Blind paired model review with fixed gold, then local evidence inspection; preserve raw judgments separately",
+  "source_changes": "Dedicated collection and Neo4j endpoint only; fixed both-tool harness is experiment behavior, not proof of original agent always invoking both"
+}

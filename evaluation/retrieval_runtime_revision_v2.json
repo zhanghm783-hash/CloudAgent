@@ -1,0 +1,10 @@
+{
+  "runtime_revision": "v2_uncapped",
+  "frozen_cases_sha256": "9728ddb0ef2a263381ddd720aa50ef60a02e8fea61617960796230068d590306",
+  "script_sha256": "41f019e331d103d3e8a42f093cdb3d231114fafd359dde26b7766c6b6d9b4ed7",
+  "change": "Evaluation-only 512 token cap caused generated Cypher truncation; full run stopped, raw retained; rerun whole unchanged frozen cases with original model token default",
+  "excluded_run": "CloudAgent智能客服实测\\evaluation\\runs\\retrieval_expanded_20261124_161614",
+  "model_max_tokens": null,
+  "same_questions_labels_and_source_code": true,
+  "created_utc": "2026-11-24T08:19:24.897408+00:00"
+}

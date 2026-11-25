@@ -1,0 +1,8 @@
+{
+  "collection": "cloudagent_eval_cache_20261124",
+  "stats_before": {
+    "row_count": 4
+  },
+  "metric": "COSINE",
+  "threshold": 0.28
+}

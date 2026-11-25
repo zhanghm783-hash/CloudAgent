@@ -1,0 +1,26 @@
+{
+  "variant": "working",
+  "total": 32,
+  "hits": 4,
+  "hit_rate": 0.125,
+  "false_hits": 0,
+  "false_hit_rate_among_hits": 0.0,
+  "by_kind": {
+    "exact": {
+      "n": 4,
+      "hits": 4,
+      "false_hits": 0
+    },
+    "not_covered": {
+      "n": 16,
+      "hits": 0,
+      "false_hits": 0
+    },
+    "paraphrase": {
+      "n": 12,
+      "hits": 0,
+      "false_hits": 0
+    }
+  },
+  "scope": "working cache logic on 32 curated requests, four original preset answers; not production hit rate"
+}

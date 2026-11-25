@@ -1,0 +1,242 @@
+[
+  {
+    "id": "V001",
+    "query": "一般来说，包月服务器的退订资格有哪些？",
+    "memory_context": "",
+    "business_label": "product_agent",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V002",
+    "query": "请解释关机后的计算费用和存储费用规则。",
+    "memory_context": "",
+    "business_label": "product_agent",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V003",
+    "query": "退款手续费的通用计算办法是什么？",
+    "memory_context": "",
+    "business_label": "product_agent",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V004",
+    "query": "VPC与交换机分别属于地域级还是可用区级？",
+    "memory_context": "",
+    "business_label": "product_agent",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V005",
+    "query": "介绍抢占式实例的保护和回收规则。",
+    "memory_context": "",
+    "business_label": "product_agent",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V006",
+    "query": "安全组作用在实例还是网卡上？",
+    "memory_context": "",
+    "business_label": "product_agent",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V007",
+    "query": "请查看我名下的服务器运行情况。",
+    "memory_context": "",
+    "business_label": "billing_agent",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V008",
+    "query": "列一下本账号最近购买的资源。",
+    "memory_context": "",
+    "business_label": "billing_agent",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V009",
+    "query": "帮忙查我有没有还没支付的云产品订单。",
+    "memory_context": "",
+    "business_label": "billing_agent",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V010",
+    "query": "我购买的服务器具体部署在哪个可用区？",
+    "memory_context": "",
+    "business_label": "billing_agent",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V011",
+    "query": "查一下我那台实例的IP地址。",
+    "memory_context": "",
+    "business_label": "billing_agent",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V012",
+    "query": "我最近一张订单实际支付了多少钱？",
+    "memory_context": "",
+    "business_label": "billing_agent",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V013",
+    "query": "想采购一款云数据库，给我商品购买入口。",
+    "memory_context": "",
+    "business_label": "recommendation_agent",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V014",
+    "query": "推荐几款现售云服务器，附上购买活动地址。",
+    "memory_context": "",
+    "business_label": "recommendation_agent",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V015",
+    "query": "我是来买GPU机器的，请给我可购买的产品。",
+    "memory_context": "",
+    "business_label": "recommendation_agent",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V016",
+    "query": "为我们采购服务器挑商品，不需要推广佣金。",
+    "memory_context": "",
+    "business_label": "recommendation_agent",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V017",
+    "query": "有哪些可下单的存储产品？帮我推荐。",
+    "memory_context": "",
+    "business_label": "recommendation_agent",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V018",
+    "query": "帮我选购当前平台能卖的计算型商品。",
+    "memory_context": "",
+    "business_label": "recommendation_agent",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V019",
+    "query": "我想做云产品推广员，有什么返利商品？",
+    "memory_context": "",
+    "business_label": "promotion_agent",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V020",
+    "query": "我需要向客户分享云主机的宣传图片。",
+    "memory_context": "",
+    "business_label": "promotion_agent",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V021",
+    "query": "给我生成RDS产品的营销海报。",
+    "memory_context": "",
+    "business_label": "promotion_agent",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V022",
+    "query": "如何拿到推广GPU的个人邀请链接？",
+    "memory_context": "",
+    "business_label": "promotion_agent",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V023",
+    "query": "我要赚服务器推荐佣金，准备哪些物料？",
+    "memory_context": "",
+    "business_label": "promotion_agent",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V024",
+    "query": "帮我制作适合发社群的云服务器广告图。",
+    "memory_context": "",
+    "business_label": "promotion_agent",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "V025",
+    "query": "请分析我现有实例是不是配高了，如何节省支出？",
+    "memory_context": "",
+    "business_label": "finops",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "V026",
+    "query": "结合最近一周监控，找出可以缩容的机器。",
+    "memory_context": "",
+    "business_label": "finops",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "V027",
+    "query": "云账单压力大，帮我做成本优化。",
+    "memory_context": "",
+    "business_label": "finops",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "V028",
+    "query": "我有哪些机器长期不用，可以停掉省费用？",
+    "memory_context": "",
+    "business_label": "finops",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "V029",
+    "query": "检查我的实例利用率，给一份降本建议。",
+    "memory_context": "",
+    "business_label": "finops",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "V030",
+    "query": "帮我判断服务器是否闲置，并提出降配置方案。",
+    "memory_context": "",
+    "business_label": "finops",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  }
+]

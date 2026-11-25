@@ -1,0 +1,14 @@
+{
+  "scheduled": 16,
+  "executed": 2,
+  "errors": 1,
+  "counts": {
+    "vector": 1,
+    "hybrid": 1
+  },
+  "input_tokens": 8984,
+  "output_tokens": 1390,
+  "conservative_estimated_rmb": 0.0183072,
+  "grading": "AI preliminary judgments, requires inspection of raw contexts",
+  "contract_sha256": "65ef8798bbdbe5f77db2f769fdd54275d3054dfac0c028cf314742a9df5871b5"
+}

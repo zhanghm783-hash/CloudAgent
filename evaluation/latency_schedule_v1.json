@@ -1,0 +1,62 @@
+[
+  {
+    "query": "云服务器ECS的退款规则是什么？",
+    "arm": "cache_hit",
+    "repetition": 1
+  },
+  {
+    "query": "云服务器ECS的退款规则是什么？",
+    "arm": "cache_off",
+    "repetition": 1
+  },
+  {
+    "query": "VPC 专有网络怎么计费？",
+    "arm": "cache_hit",
+    "repetition": 1
+  },
+  {
+    "query": "VPC 专有网络怎么计费？",
+    "arm": "cache_off",
+    "repetition": 1
+  },
+  {
+    "query": "云服务器ECS的退款规则是什么？",
+    "arm": "cache_hit",
+    "repetition": 2
+  },
+  {
+    "query": "云服务器ECS的退款规则是什么？",
+    "arm": "cache_off",
+    "repetition": 2
+  },
+  {
+    "query": "VPC 专有网络怎么计费？",
+    "arm": "cache_hit",
+    "repetition": 2
+  },
+  {
+    "query": "VPC 专有网络怎么计费？",
+    "arm": "cache_off",
+    "repetition": 2
+  },
+  {
+    "query": "云服务器ECS的退款规则是什么？",
+    "arm": "cache_off",
+    "repetition": 3
+  },
+  {
+    "query": "云服务器ECS的退款规则是什么？",
+    "arm": "cache_hit",
+    "repetition": 3
+  },
+  {
+    "query": "VPC 专有网络怎么计费？",
+    "arm": "cache_off",
+    "repetition": 3
+  },
+  {
+    "query": "VPC 专有网络怎么计费？",
+    "arm": "cache_hit",
+    "repetition": 3
+  }
+]

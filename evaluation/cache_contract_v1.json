@@ -1,0 +1,13 @@
+{
+  "cases": 32,
+  "composition": {
+    "exact": 4,
+    "paraphrase": 12,
+    "not_covered": 16
+  },
+  "scope": "AI-curated diagnostic distribution; not production hit rate",
+  "fixture_sha256": "6d8a36c2c1cc59944614636cc65db549466b03b7df90f8062928c467ce7f27ad",
+  "cache_logic": "baseline source; collection namespace only overridden",
+  "thresholds": "baseline initially; any threshold repair is a separate later version",
+  "expected_index": "cached answer suitable for query; negative questions require extra facts or user-specific action"
+}

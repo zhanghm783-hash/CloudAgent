@@ -1,0 +1,26 @@
+{
+  "cases": 200,
+  "cases_sha256": "a4e2cf5dd6f07ed217c4b90187e12182a72542125e9fa1636801a21047f2a197",
+  "created_utc": "2026-11-24T08:09:03.317257+00:00",
+  "scope": "Fresh AI-authored stratified synthetic holdout; not independent human or production traffic; freeze before outputs and no tuning in this round",
+  "strata": "5 business classes x 4 styles x 10; equal weighting; not measured enterprise traffic proportions",
+  "memory": "50 cases supply authored memory_context, testing routing given a summary; memory extraction is not tested",
+  "gold_policy": "Explicit current primary request; personal asset lookup=billing; new procurement=recommendation; marketing=promotion; existing asset cost optimization=finops; general knowledge or unsupported intent=product fallback",
+  "runtime": {
+    "model": "qwen-plus",
+    "temperature": 0.1,
+    "max_output_tokens": 64,
+    "retries": 0,
+    "concurrency": 4
+  },
+  "source_sha256": {
+    "baseline": "1b52f94f621b5b10a5d02bebdabd744d43d8537b05fe0914951733c584ed7a95",
+    "working": "c1ed91467d5f2cf63bc68af2503e5e4a22b97e6559dfe9471b030ca6bf561e9b"
+  },
+  "metrics": [
+    "all scheduled case accuracy, route+FinOps flag",
+    "per class and per style accuracy",
+    "paired discordance and Wilson 95% intervals"
+  ],
+  "repeat": "Deterministic preselected 40 cases, 2 per class/style cell, repeated once in working version; separate stability result, no duplicate weighting in headline"
+}

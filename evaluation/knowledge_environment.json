@@ -1,0 +1,54 @@
+{
+  "docs": 6,
+  "chunks": 41,
+  "collection": "cloudagent_eval_docs_20261124",
+  "stats": {
+    "row_count": 41
+  },
+  "embedding_model": "text-embedding-v2",
+  "original_splitter": {
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "separators": [
+      "\n## ",
+      "\n### ",
+      "\n\n",
+      "\n",
+      " ",
+      ""
+    ]
+  },
+  "initial_milvus_collections": [
+    "cloudagent_eval_cache_20261124",
+    "mult_agent_knowledge",
+    "tidb_benchmark_v1",
+    "tidb_enterprise_v2",
+    "complex_native_v1",
+    "complex_enhanced_v1"
+  ],
+  "graph_files": [
+    {
+      "file": "billing_and_refund_policy.json",
+      "sha256": "d004d52acecc6f5fbe56412c1fa8d8e17cb431bc99c33e1292944572519ca378",
+      "nodes": 40,
+      "edges": 42
+    },
+    {
+      "file": "ecs_network_security.json",
+      "sha256": "0665d37881ae448433e56087e82ec6b269e10d3ace123eb0b737af2bc266fdef",
+      "nodes": 24,
+      "edges": 24
+    },
+    {
+      "file": "ecs_product_info.json",
+      "sha256": "75a737d51dc3823dcdd2fe5ecd816b414c8ebd3908a3417ef0b9702a7206013b",
+      "nodes": 138,
+      "edges": 147
+    }
+  ],
+  "graph_counts": {
+    "nodes": 188,
+    "edges": 230
+  },
+  "scope": "Dedicated CloudAgent knowledge collection and newly created dedicated Neo4j container only"
+}

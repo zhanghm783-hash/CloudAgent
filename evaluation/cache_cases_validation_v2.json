@@ -1,0 +1,194 @@
+[
+  {
+    "id": "H001",
+    "query": "云服务器ECS的退款规则是什么？",
+    "expected_cache_index": 0,
+    "kind": "exact_control"
+  },
+  {
+    "id": "H002",
+    "query": "ECS的退费政策请说明一下。",
+    "expected_cache_index": 0,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H003",
+    "query": "云主机退订都有哪些规则？",
+    "expected_cache_index": 0,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H004",
+    "query": "云服务器退钱的基本规定是什么？",
+    "expected_cache_index": 0,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H005",
+    "query": "退款要多久到账？",
+    "expected_cache_index": 1,
+    "kind": "exact_control"
+  },
+  {
+    "id": "H006",
+    "query": "退款审核完成后，钱大约多久退回？",
+    "expected_cache_index": 1,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H007",
+    "query": "退费通常需要多少工作日？",
+    "expected_cache_index": 1,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H008",
+    "query": "退订款项一般什么时候回到支付账户？",
+    "expected_cache_index": 1,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H009",
+    "query": "你们的云计算架构师课程有效期是多久？",
+    "expected_cache_index": 2,
+    "kind": "exact_control"
+  },
+  {
+    "id": "H010",
+    "query": "架构师课程激活之后能学多久？",
+    "expected_cache_index": 2,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H011",
+    "query": "云计算架构师课的使用期限是多少？",
+    "expected_cache_index": 2,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H012",
+    "query": "买了高级云计算架构师认证课，观看期多长？",
+    "expected_cache_index": 2,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H013",
+    "query": "VPC 专有网络怎么计费？",
+    "expected_cache_index": 3,
+    "kind": "exact_control"
+  },
+  {
+    "id": "H014",
+    "query": "搭建一个VPC网络本体收费不？",
+    "expected_cache_index": 3,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H015",
+    "query": "专有网络以及它的配套服务如何收钱？",
+    "expected_cache_index": 3,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H016",
+    "query": "VPC本身的费用和相关网络服务怎么收取？",
+    "expected_cache_index": 3,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "H017",
+    "query": "列出我账户所有订单。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H018",
+    "query": "请查看我的服务器是否已停机。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H019",
+    "query": "推荐可以购买的RDS商品。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H020",
+    "query": "为GPU商品做一张营销海报。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H021",
+    "query": "分析资源监控，告诉我如何降低成本。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H022",
+    "query": "ecs.g8a.xlarge可以绑多少张网卡？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H023",
+    "query": "高可用RDS允许几个只读副本？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H024",
+    "query": "不同地域的EIP能互相绑定吗？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H025",
+    "query": "账号今年已经退过一次，我还能再申请五天无理由吗？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H026",
+    "query": "实例续费以后能否再享受无理由退订？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H027",
+    "query": "退费超过两周还未到账，帮我催一下。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H028",
+    "query": "课程已过期，帮我免费延长一年。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H029",
+    "query": "服务器访问数据库失败怎么处理？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H030",
+    "query": "帮我查询这笔退款审核通过了没有。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H031",
+    "query": "退掉账号后还能恢复原来的实例数据吗？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "H032",
+    "query": "实例降配后还能享有五天退款吗？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  }
+]

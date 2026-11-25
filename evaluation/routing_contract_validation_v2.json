@@ -1,0 +1,12 @@
+{
+  "cases": 30,
+  "cases_sha256": "af738d35f4c79b4df39f79334526e01efcdabf1a3aa1e5ca1ac5f94cd47e9131",
+  "scope": "30 new AI-authored validation queries, five classes balanced; prepared after working prompt repair, not used to tune it; no production distribution claim",
+  "runtime": {
+    "model": "qwen-plus",
+    "temperature": 0.1,
+    "max_output_tokens": 64,
+    "retries": 0,
+    "concurrency": 2
+  }
+}

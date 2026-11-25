@@ -1,0 +1,14 @@
+{
+  "variant": "baseline",
+  "repeat": false,
+  "scheduled": 200,
+  "executed": 200,
+  "correct": 193,
+  "errors": 0,
+  "input_tokens": 85456,
+  "output_tokens": 518,
+  "conservative_estimated_rmb": 0.0725088,
+  "cases_sha256": "a4e2cf5dd6f07ed217c4b90187e12182a72542125e9fa1636801a21047f2a197",
+  "source_sha256": "1b52f94f621b5b10a5d02bebdabd744d43d8537b05fe0914951733c584ed7a95",
+  "accuracy": 0.965
+}

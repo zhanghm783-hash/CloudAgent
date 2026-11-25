@@ -1,0 +1,27 @@
+{
+  "development_v1": {
+    "baseline": {
+      "n": 32,
+      "hits": 4,
+      "false_hits": 0
+    },
+    "working": {
+      "n": 32,
+      "hits": 16,
+      "false_hits": 0
+    }
+  },
+  "exposed_v2": {
+    "baseline": {
+      "n": 32,
+      "hits": 4,
+      "false_hits": 0
+    },
+    "working": {
+      "n": 32,
+      "hits": 15,
+      "false_hits": 0
+    }
+  },
+  "scope": "Actual original/final get_cache code and live Milvus using saved real query embeddings; exposed development data, no new API calls"
+}

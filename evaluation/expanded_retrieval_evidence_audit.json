@@ -1,0 +1,2831 @@
+[
+  {
+    "id": "Q001",
+    "category": "specification",
+    "query": "我需要核对ecs.g8a.xlarge的CPU核数与内存容量，两项都给我。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "g8small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.g8a.xlarge**：4 vCPU，16 GiB 内存。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "g8small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.g8a.xlarge**：4 vCPU，16 GiB 内存。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q002",
+    "category": "specification",
+    "query": "ecs.g8a.xlarge的网络带宽、包速率以及可挂载网卡的三个上限分别是？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "g8small_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 10 Gbps，最大收发包能力 200 万 PPS，最多支持绑定 3 个弹性网卡"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "g8small_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 10 Gbps，最大收发包能力 200 万 PPS，最多支持绑定 3 个弹性网卡"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q003",
+    "category": "specification",
+    "query": "准备核验ecs.g8a.4xlarge资源清单，它是几核、多少GiB内存？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "g8big_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.g8a.4xlarge**：16 vCPU，64 GiB 内存。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "g8big_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.g8a.4xlarge**：16 vCPU，64 GiB 内存。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q004",
+    "category": "specification",
+    "query": "ecs.g8a.4xlarge的带宽、收发包和ENI限制都是多少？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "g8big_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 25 Gbps，最大收发包能力 600 万 PPS，最多支持绑定 8 个弹性网卡"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "g8big_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 25 Gbps，最大收发包能力 600 万 PPS，最多支持绑定 8 个弹性网卡"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q005",
+    "category": "specification",
+    "query": "ecs.c7.large的处理器核数和内存大小，请同时确认。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "c7small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.large**：2 vCPU，4 GiB 内存。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "c7small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.large**：2 vCPU，4 GiB 内存。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q006",
+    "category": "specification",
+    "query": "c7.large最多几块ENI，同时网络Gbps和PPS的限制分别多少？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "c7small_net": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_product_info.md",
+            "required_quote": "最高网络带宽 5 Gbps，最大收发包能力 50 万 PPS，最多支持 2 个 ENI"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "c7small_net": {
+            "present": true,
+            "kind": "actual_graph_row",
+            "evidence": {
+              "max_eni_count": "2",
+              "network_gbps": "5 Gbps",
+              "pps_limit": "500000"
+            },
+            "entity": "ecs.c7.large",
+            "properties": {
+              "network_bandwidth": "5 Gbps",
+              "pps": "500000",
+              "eni_count": "2"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q007",
+    "category": "specification",
+    "query": "ecs.c7.8xlarge是几核配多少内存的？我在核对硬件参数。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "c7big_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.8xlarge**：32 vCPU，64 GiB 内存。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "c7big_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.8xlarge**：32 vCPU，64 GiB 内存。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q008",
+    "category": "specification",
+    "query": "把ecs.c7.8xlarge的网卡数、带宽、PPS三个上限列齐。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "c7big_net": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_product_info.md",
+            "required_quote": "最高网络带宽 40 Gbps，最大收发包能力 1200 万 PPS，最多支持 15 个 ENI"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "c7big_net": {
+            "present": true,
+            "kind": "actual_graph_row",
+            "evidence": {
+              "eni_count": "15",
+              "network_bandwidth": "40 Gbps",
+              "pps": "12000000"
+            },
+            "entity": "ecs.c7.8xlarge",
+            "properties": {
+              "network_bandwidth": "40 Gbps",
+              "pps": "12000000",
+              "eni_count": "15"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q009",
+    "category": "specification",
+    "query": "ecs.gn7i-c8g1.2xlarge是什么CPU内存组合，用什么GPU、显存多大？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "gpu_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.gn7i-c8g1.2xlarge**：8 vCPU，30 GiB 内存，搭载 1 块 NVIDIA A10 GPU（24GB 显存）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "gpu_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.gn7i-c8g1.2xlarge**：8 vCPU，30 GiB 内存，搭载 1 块 NVIDIA A10 GPU（24GB 显存）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q010",
+    "category": "specification",
+    "query": "gn7i-c8g1.2xlarge能用最低什么等级的系统盘启动？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "gpu_disk": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须搭配 ESSD PL2 及以上级别的系统盘启动"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "gpu_disk": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须搭配 ESSD PL2 及以上级别的系统盘启动"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q011",
+    "category": "specification",
+    "query": "北京G区支持哪些通用和计算系列，GPU及云盘类型有哪些限制？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "zone_g": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持通用型 g8a、计算型 c8a，不支持 GPU 实例，仅支持 ESSD AutoPL 和 ESSD PL1 云盘。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "zone_g": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持通用型 g8a、计算型 c8a，不支持 GPU 实例，仅支持 ESSD AutoPL 和 ESSD PL1 云盘。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q012",
+    "category": "specification",
+    "query": "北京K区对第八代、gn7i和ESSD各等级的支持范围是什么？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "zone_k": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持全系第8代实例、GPU 计算型 gn7i。支持 ESSD 全系列（PL0/PL1/PL2/PL3）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "zone_k": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持全系第8代实例、GPU 计算型 gn7i。支持 ESSD 全系列（PL0/PL1/PL2/PL3）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q013",
+    "category": "specification",
+    "query": "新加坡A区能用哪两种规格族，单实例网络带宽最高多少？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "singapore": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持 g7、c7，网络带宽出口限制较为严格（最高支持单实例 10Gbps）"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "singapore": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持 g7、c7，网络带宽出口限制较为严格（最高支持单实例 10Gbps）"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q014",
+    "category": "specification",
+    "query": "ESSD PL0盘的IOPS与吞吐峰值这两项是多少？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pl0": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 10000，最高吞吐 180 MB/s。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pl0": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 10000，最高吞吐 180 MB/s。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q015",
+    "category": "specification",
+    "query": "PL1云盘的最高IOPS和每秒吞吐量分别多少？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pl1": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 50000，最高吞吐 350 MB/s。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pl1": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 50000，最高吞吐 350 MB/s。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q016",
+    "category": "specification",
+    "query": "PL2盘IOPS和吞吐上限各是多少，哪些规格能挂载它？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pl2": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 100000，最高吞吐 750 MB/s。"
+          },
+          "pl2_compat": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "仅支持挂载于 g8a、gn7i 及 16 vCPU 以上规格的 c7 实例。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pl2": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 100000，最高吞吐 750 MB/s。"
+          },
+          "pl2_compat": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "仅支持挂载于 g8a、gn7i 及 16 vCPU 以上规格的 c7 实例。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q017",
+    "category": "specification",
+    "query": "本地NVMe盘重启的数据风险是什么，能给g8a和c7挂吗？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "nvme": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "不提供数据持久化保障，重启实例数据丢失，但具备极低延迟。仅搭配特定的本地盘实例族（如 i4）使用，**不支持** g8a 和 c7。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "nvme": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "不提供数据持久化保障，重启实例数据丢失，但具备极低延迟。仅搭配特定的本地盘实例族（如 i4）使用，**不支持** g8a 和 c7。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q018",
+    "category": "policy",
+    "query": "按量与包月相互转换是否对称？包月能否变抢占式？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pay_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持将“按量付费”实例转为“包年包月”实例；但**不支持**将“包年包月”实例转为“按量付费”或“抢占式”实例。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pay_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持将“按量付费”实例转为“包年包月”实例；但**不支持**将“包年包月”实例转为“按量付费”或“抢占式”实例。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q019",
+    "category": "policy",
+    "query": "按量付费是预付还是后付，以什么粒度计费、什么时间出账？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pay_cycle": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "后付费模式。按秒计费，每小时整点出具账单。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pay_cycle": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "后付费模式。按秒计费，每小时整点出具账单。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q020",
+    "category": "policy",
+    "query": "想暂停vCPU和内存收费，需要哪个实例状态以及哪个开关？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "stopped_compute": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "当实例状态变为 `Stopped` 且开启了“停机不收费”时，计算资源（vCPU 和内存）将停止计费。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "stopped_compute": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "当实例状态变为 `Stopped` 且开启了“停机不收费”时，计算资源（vCPU 和内存）将停止计费。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q021",
+    "category": "policy",
+    "query": "带本地盘的实例停机后是否免计算费，云盘和保留EIP是否继续收费？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "stopped_exclude": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "挂载了**本地盘 (NVMe SSD)** 的实例（如 i4 系列）或带有本地盘的 **GPU 实例 (gn7i)**，**不支持**停机不收费，关机后计算资源依然计费。云盘 (ESSD) 和保留的 EIP 无论是否关机都持续计费。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "stopped_exclude": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "挂载了**本地盘 (NVMe SSD)** 的实例（如 i4 系列）或带有本地盘的 **GPU 实例 (gn7i)**，**不支持**停机不收费，关机后计算资源依然计费。云盘 (ESSD) 和保留的 EIP 无论是否关机都持续计费。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q022",
+    "category": "policy",
+    "query": "Spot创建后有多久保护，被回收之前会提前多少时间通知？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "spot_protect": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "创建后提供 1 小时的库存与价格保护期。"
+          },
+          "spot_notice": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 5 分钟发送系统事件通知"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "spot_protect": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "创建后提供 1 小时的库存与价格保护期。"
+          },
+          "spot_notice": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 5 分钟发送系统事件通知"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q023",
+    "category": "policy",
+    "query": "抢占式机器能不能直接转为包年包月？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "spot_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "抢占式实例**绝对不支持**转为包年包月。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "spot_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "抢占式实例**绝对不支持**转为包年包月。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q024",
+    "category": "policy",
+    "query": "刚买包月云机想全额退，时限和续费降配条件分别是什么？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "refund_condition": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "新购的“包年包月”实例，在购买后的 **5 天内**，且实例未发生过降配、续费等操作，支持全额退款。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "refund_condition": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "新购的“包年包月”实例，在购买后的 **5 天内**，且实例未发生过降配、续费等操作，支持全额退款。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q025",
+    "category": "policy",
+    "query": "五天退订一年能享几次，一次最多可以退多少机器？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "refund_quota": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "每个实名认证账号，每个自然年仅享有 1 次“五天无理由退款”权益（一次最多退订 10 台实例）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "refund_quota": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "每个实名认证账号，每个自然年仅享有 1 次“五天无理由退款”权益（一次最多退订 10 台实例）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q026",
+    "category": "policy",
+    "query": "超过无理由期限的退订公式怎么写，算出来不大于零又怎么办？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "refund_formula": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "退款金额 = 订单实付金额 - (已使用天数 × 按量付费单价) - (订单实付金额 × 15% 退订手续费)。"
+          },
+          "refund_zero": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "如果按照上述公式计算出的金额小于等于 0，则不予退款。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "refund_formula": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "退款金额 = 订单实付金额 - (已使用天数 × 按量付费单价) - (订单实付金额 × 15% 退订手续费)。"
+          },
+          "refund_zero": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "如果按照上述公式计算出的金额小于等于 0，则不予退款。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q027",
+    "category": "policy",
+    "query": "按量实例欠费后数据保留几天，逾期后机器和云盘分别怎样处理？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "overdue": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "实例将进入“欠费停机”状态（保留数据 15 天）。超过 15 天未充值，实例及挂载的云盘将被**彻底释放（销毁）**。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "overdue": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "实例将进入“欠费停机”状态（保留数据 15 天）。超过 15 天未充值，实例及挂载的云盘将被**彻底释放（销毁）**。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q028",
+    "category": "policy",
+    "query": "公网按流量收费收哪个方向，单位是什么，进方向收费吗？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "traffic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "出网流量 (Outbound)** 按 GB 计费（例如 0.8 元/GB）。**入网流量 (Inbound) 免费"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "traffic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "出网流量 (Outbound)** 按 GB 计费（例如 0.8 元/GB）。**入网流量 (Inbound) 免费"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q029",
+    "category": "network",
+    "query": "VPC下面的交换机是地域级还是可用区级的？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "vswitch": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "交换机是可用区级别的"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "vswitch": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "交换机是可用区级别的"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q030",
+    "category": "network",
+    "query": "同一个VPC里的两台ECS处于不同可用区，默认内网能否通信，有什么控制限制？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "samevpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "内网是默认完全互通的（不受网段限制，但受安全组控制）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "samevpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "内网是默认完全互通的（不受网段限制，但受安全组控制）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q031",
+    "category": "network",
+    "query": "北京生产VPC要连开发VPC，默认能通吗，需要什么云服务？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "crossvpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "生产环境 `vpc-prod-beijing` 的 ECS 默认绝对无法访问开发环境。必须配置 **云企业网 (CEN)** 实现路由打通。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "crossvpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "生产环境 `vpc-prod-beijing` 的 ECS 默认绝对无法访问开发环境。必须配置 **云企业网 (CEN)** 实现路由打通。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q032",
+    "category": "network",
+    "query": "公网IP在北京，目标ECS在杭州，这样能直接绑定吗？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "eip_region": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "北京的 EIP 只能绑定给北京地域的 ECS，**严禁跨地域绑定**。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "eip_region": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "北京的 EIP 只能绑定给北京地域的 ECS，**严禁跨地域绑定**。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q033",
+    "category": "network",
+    "query": "EIP能挂经典网络机器吗，绑定目标有什么网络类型限制？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "eip_target": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "EIP 只能绑定在**专有网络类型**的资源上。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "eip_target": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "EIP 只能绑定在**专有网络类型**的资源上。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q034",
+    "category": "network",
+    "query": "包月ECS现在用固定带宽，加入共享带宽前要先做哪种计费变更？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "shared_bandwidth": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "“按固定带宽”计费，无法加入共享带宽，必须先变更为“按使用流量”计费。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "shared_bandwidth": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "“按固定带宽”计费，无法加入共享带宽，必须先变更为“按使用流量”计费。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q035",
+    "category": "network",
+    "query": "单ENI可关联的安全组数量及规则合并方式，请一起说明。",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "eni_sg": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最多可加入 **5 个安全组**。系统会取这些安全组规则的并集。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "eni_sg": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最多可加入 **5 个安全组**。系统会取这些安全组规则的并集。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q036",
+    "category": "network",
+    "query": "生产Web安全组的SSH端口开放给谁，其余入站流量怎样处理？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "sg_web": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "允许特定堡垒机 IP (如 `203.0.113.1/32`) 访问 TCP `22` (SSH)。拒绝其他所有入站流量。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "sg_web": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "允许特定堡垒机 IP (如 `203.0.113.1/32`) 访问 TCP `22` (SSH)。拒绝其他所有入站流量。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q037",
+    "category": "network",
+    "query": "数据库安全组允许哪个来源安全组经哪个内网端口访问MySQL？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "sg_db": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "仅允许源安全组为 `sg-web-prod` 的实例，通过内网访问 TCP `3306` 端口。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "sg_db": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "仅允许源安全组为 `sg-web-prod` 的实例，通过内网访问 TCP `3306` 端口。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q038",
+    "category": "database",
+    "query": "这份知识库中RDS MySQL与PostgreSQL分别列出哪些版本？",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_mysql": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**版本支持**：5.7, 8.0。"
+          },
+          "rds_pg": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**版本支持**：13, 14, 15。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_mysql": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**版本支持**：5.7, 8.0。"
+          },
+          "rds_pg": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**版本支持**：13, 14, 15。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q039",
+    "category": "database",
+    "query": "基础版RDS有没有备用节点，它的节点架构怎样？",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_basic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "单节点部署，无备用节点"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_basic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "单节点部署，无备用节点"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q040",
+    "category": "database",
+    "query": "北京K区主RDS断电，VIP多久切到哪里，业务要不要改连接串？",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q041",
+    "category": "database",
+    "query": "RDS读写分离最多几台只读实例，读写请求的路由分别怎样？",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_readonly": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "高可用版 RDS 支持挂载最多 10 个只读实例。"
+          },
+          "rds_route": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "写请求自动路由到主节点，读请求根据权重自动分发到各个只读实例。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_readonly": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "高可用版 RDS 支持挂载最多 10 个只读实例。"
+          },
+          "rds_route": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "写请求自动路由到主节点，读请求根据权重自动分发到各个只读实例。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q042",
+    "category": "database",
+    "query": "ECS访问RDS需要什么地域/VPC条件，RDS白名单要填什么？",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_network": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须位于**同一个地域（如华北2 北京）**且**同一个专有网络 VPC（如 vpc-prod-beijing）**内。"
+          },
+          "rds_whitelist": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "将访问它的 ECS 实例的私网 IP（如 `10.0.0.15`）或者所在的 VPC 网段（如 `10.0.0.0/16`）添加到 RDS 的访问白名单中。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_network": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须位于**同一个地域（如华北2 北京）**且**同一个专有网络 VPC（如 vpc-prod-beijing）**内。"
+          },
+          "rds_whitelist": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "将访问它的 ECS 实例的私网 IP（如 `10.0.0.15`）或者所在的 VPC 网段（如 `10.0.0.0/16`）添加到 RDS 的访问白名单中。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q043",
+    "category": "database",
+    "query": "限制了ECS出网安全组时，连接MySQL和PostgreSQL各要放什么端口？",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_egress": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "确保放行目标为 RDS 内网 IP、目标端口为 **TCP 3306 (MySQL)** 或 **TCP 5432 (PostgreSQL)** 的流量。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_egress": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "确保放行目标为 RDS 内网 IP、目标端口为 **TCP 3306 (MySQL)** 或 **TCP 5432 (PostgreSQL)** 的流量。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q044",
+    "category": "troubleshooting",
+    "query": "GPU遇到ZoneMismatch建议迁哪个可用区，Spot缺货的可用区策略是什么？",
+    "sources": [
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "zone_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "建议 GPU 实例迁移至 **可用区 K** 部署。抢占式实例建议开启“可用区随机分配”策略，或选择 **可用区 L**"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "zone_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "建议 GPU 实例迁移至 **可用区 K** 部署。抢占式实例建议开启“可用区随机分配”策略，或选择 **可用区 L**"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q045",
+    "category": "troubleshooting",
+    "query": "ENI配额从哪个API的哪个字段查，不够时应如何解决？",
+    "sources": [
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "eni_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "调用 `DescribeInstanceTypes` 接口查询当前规格的 `EniQuantity` 配额。如需更多网卡，必须升级（Upgrade）实例规格至更高核数。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "eni_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "调用 `DescribeInstanceTypes` 接口查询当前规格的 `EniQuantity` 配额。如需更多网卡，必须升级（Upgrade）实例规格至更高核数。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q046",
+    "category": "troubleshooting",
+    "query": "Windows Server 2022卡在启动，两核是不是不够，最低要求是多少？",
+    "sources": [
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "windows": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "Windows Server 2022 **强制要求 4 vCPU 及以上** 规格（如 ecs.g8a.xlarge）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "windows": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "Windows Server 2022 **强制要求 4 vCPU 及以上** 规格（如 ecs.g8a.xlarge）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q047",
+    "category": "troubleshooting",
+    "query": "两核机启动Windows Server 2022失败，已有实例可以怎样调整？",
+    "sources": [
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "windows_fix": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "强制停止实例，通过控制台“更换操作系统”变更为 Linux 3，或将实例规格升级至 4 vCPU 以上。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "windows_fix": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "强制停止实例，通过控制台“更换操作系统”变更为 Linux 3，或将实例规格升级至 4 vCPU 以上。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q048",
+    "category": "troubleshooting",
+    "query": "网络PPS已经碰规格上限，还该调安全组吗，应当采取什么措施？",
+    "sources": [
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pps_fix": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "此时调整安全组或系统参数无效，**必须变配**（例如升级到 ecs.c7.8xlarge，支持 1200 万 PPS 和 40 Gbps 带宽）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pps_fix": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "此时调整安全组或系统参数无效，**必须变配**（例如升级到 ecs.c7.8xlarge，支持 1200 万 PPS 和 40 Gbps 带宽）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q049",
+    "category": "support",
+    "query": "基础支持在哪些时段响应，一般多久首次回复？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "basic_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "工作日 9:00-18:00 响应，一般在 4-8 小时内首次回复。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "basic_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "工作日 9:00-18:00 响应，一般在 4-8 小时内首次回复。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q050",
+    "category": "support",
+    "query": "企业级支持有没有全天候服务，核心数据库P1故障首次响应多久？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "enterprise_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "enterprise_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q051",
+    "category": "support",
+    "query": "智能客服在什么低置信度或连续未解决条件下转人工？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "escalation": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "低于 0.4），或者用户连续两次反馈“未解决”，系统将自动流转至人工兜底。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "escalation": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "低于 0.4），或者用户连续两次反馈“未解决”，系统将自动流转至人工兜底。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q052",
+    "category": "support",
+    "query": "准备提工单，实例、地域和报错相关的材料至少应该带哪些？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "ticket_info": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "完整的**实例 ID (如 i-bp1xxx)**、**地域 (Region)**、**报错信息截图**或**具体的错误码"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "ticket_info": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "完整的**实例 ID (如 i-bp1xxx)**、**地域 (Region)**、**报错信息截图**或**具体的错误码"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q053",
+    "category": "support",
+    "query": "宿主机计划维护会提前几天发送重启迁移通知？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "maintenance": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 3-7 天发送“实例将发生重启或迁移”的通知。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "maintenance": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 3-7 天发送“实例将发生重启或迁移”的通知。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q054",
+    "category": "support",
+    "query": "网络类工单通常需要先提供哪种截图并核对什么路由内容？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "ticket_network": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ticket_and_support_guide.md",
+            "required_quote": "安全组的入方向规则截图，并确认 VPC 路由表中是否存在目标网段的路由条目。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": false,
+        "facts": {
+          "ticket_network": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ticket_and_support_guide.md",
+            "required_quote": "安全组的入方向规则截图，并确认 VPC 路由表中是否存在目标网段的路由条目。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q055",
+    "category": "cross_document",
+    "query": "我想用gn7i跑推理，系统盘最低等级和北京G区是否可部署请一起核验。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "gpu_disk": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须搭配 ESSD PL2 及以上级别的系统盘启动"
+          },
+          "zone_g": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持通用型 g8a、计算型 c8a，不支持 GPU 实例，仅支持 ESSD AutoPL 和 ESSD PL1 云盘。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "gpu_disk": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须搭配 ESSD PL2 及以上级别的系统盘启动"
+          },
+          "zone_g": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持通用型 g8a、计算型 c8a，不支持 GPU 实例，仅支持 ESSD AutoPL 和 ESSD PL1 云盘。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q056",
+    "category": "cross_document",
+    "query": "c7.large想跑Windows Server 2022，请把CPU内存规格和Windows最低CPU要求对照。",
+    "sources": [
+      "ecs_product_info.md",
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "c7small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.large**：2 vCPU，4 GiB 内存。"
+          },
+          "windows": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "Windows Server 2022 **强制要求 4 vCPU 及以上** 规格（如 ecs.g8a.xlarge）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "c7small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.large**：2 vCPU，4 GiB 内存。"
+          },
+          "windows": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "Windows Server 2022 **强制要求 4 vCPU 及以上** 规格（如 ecs.g8a.xlarge）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q057",
+    "category": "cross_document",
+    "query": "给g8a.xlarge挂本地NVMe以为能停机省钱，兼容性和本地盘停机计费规则分别是什么？",
+    "sources": [
+      "billing_and_refund_policy.md",
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "nvme": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "不提供数据持久化保障，重启实例数据丢失，但具备极低延迟。仅搭配特定的本地盘实例族（如 i4）使用，**不支持** g8a 和 c7。"
+          },
+          "stopped_exclude": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "挂载了**本地盘 (NVMe SSD)** 的实例（如 i4 系列）或带有本地盘的 **GPU 实例 (gn7i)**，**不支持**停机不收费，关机后计算资源依然计费。云盘 (ESSD) 和保留的 EIP 无论是否关机都持续计费。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "nvme": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "不提供数据持久化保障，重启实例数据丢失，但具备极低延迟。仅搭配特定的本地盘实例族（如 i4）使用，**不支持** g8a 和 c7。"
+          },
+          "stopped_exclude": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "挂载了**本地盘 (NVMe SSD)** 的实例（如 i4 系列）或带有本地盘的 **GPU 实例 (gn7i)**，**不支持**停机不收费，关机后计算资源依然计费。云盘 (ESSD) 和保留的 EIP 无论是否关机都持续计费。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q058",
+    "category": "cross_document",
+    "query": "c7.8xlarge的网络三项上限是多少，碰到PPS瓶颈时调安全组有没有用？",
+    "sources": [
+      "ecs_product_info.md",
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "c7big_net": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_product_info.md",
+            "required_quote": "最高网络带宽 40 Gbps，最大收发包能力 1200 万 PPS，最多支持 15 个 ENI"
+          },
+          "pps_fix": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "此时调整安全组或系统参数无效，**必须变配**（例如升级到 ecs.c7.8xlarge，支持 1200 万 PPS 和 40 Gbps 带宽）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "c7big_net": {
+            "present": true,
+            "kind": "actual_graph_row",
+            "evidence": {
+              "instance_type_id": "ecs.c7.8xlarge",
+              "network_bandwidth_mbps": "40 Gbps",
+              "pps": "12000000",
+              "eni_count": "15",
+              "vcpu": "32",
+              "memory_gib": "64 GiB"
+            },
+            "entity": "ecs.c7.8xlarge",
+            "properties": {
+              "network_bandwidth": "40 Gbps",
+              "pps": "12000000",
+              "eni_count": "15"
+            }
+          },
+          "pps_fix": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "此时调整安全组或系统参数无效，**必须变配**（例如升级到 ecs.c7.8xlarge，支持 1200 万 PPS 和 40 Gbps 带宽）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q059",
+    "category": "cross_document",
+    "query": "g8a.xlarge可挂多少网卡及网络上限是多少，ENI配额不足要用哪个接口检查和怎么解决？",
+    "sources": [
+      "ecs_product_info.md",
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "g8small_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 10 Gbps，最大收发包能力 200 万 PPS，最多支持绑定 3 个弹性网卡"
+          },
+          "eni_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "调用 `DescribeInstanceTypes` 接口查询当前规格的 `EniQuantity` 配额。如需更多网卡，必须升级（Upgrade）实例规格至更高核数。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "g8small_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 10 Gbps，最大收发包能力 200 万 PPS，最多支持绑定 3 个弹性网卡"
+          },
+          "eni_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "调用 `DescribeInstanceTypes` 接口查询当前规格的 `EniQuantity` 配额。如需更多网卡，必须升级（Upgrade）实例规格至更高核数。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q060",
+    "category": "cross_document",
+    "query": "RDS跨区容灾切换多久完成，企业支持遇到P1多久首次响应？",
+    "sources": [
+      "rds_product_info.md",
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          },
+          "enterprise_support": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ticket_and_support_guide.md",
+            "required_quote": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": false,
+        "facts": {
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          },
+          "enterprise_support": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ticket_and_support_guide.md",
+            "required_quote": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q061",
+    "category": "cross_document",
+    "query": "g8a.xlarge和c7.large的CPU内存组合分别列出来。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "g8small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.g8a.xlarge**：4 vCPU，16 GiB 内存。"
+          },
+          "c7small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.large**：2 vCPU，4 GiB 内存。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "g8small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.g8a.xlarge**：4 vCPU，16 GiB 内存。"
+          },
+          "c7small_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.c7.large**：2 vCPU，4 GiB 内存。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q062",
+    "category": "cross_document",
+    "query": "g8a.4xlarge与c7.8xlarge的带宽、PPS、网卡三个上限分别列出来。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "g8big_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 25 Gbps，最大收发包能力 600 万 PPS，最多支持绑定 8 个弹性网卡"
+          },
+          "c7big_net": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_product_info.md",
+            "required_quote": "最高网络带宽 40 Gbps，最大收发包能力 1200 万 PPS，最多支持 15 个 ENI"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": false,
+        "facts": {
+          "g8big_net": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高网络带宽 25 Gbps，最大收发包能力 600 万 PPS，最多支持绑定 8 个弹性网卡"
+          },
+          "c7big_net": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_product_info.md",
+            "required_quote": "最高网络带宽 40 Gbps，最大收发包能力 1200 万 PPS，最多支持 15 个 ENI"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q063",
+    "category": "cross_document",
+    "query": "GPU gn7i的CPU、内存、显卡显存以及最低系统盘等级都请核对。",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "gpu_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.gn7i-c8g1.2xlarge**：8 vCPU，30 GiB 内存，搭载 1 块 NVIDIA A10 GPU（24GB 显存）。"
+          },
+          "gpu_disk": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须搭配 ESSD PL2 及以上级别的系统盘启动"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "gpu_shape": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "**ecs.gn7i-c8g1.2xlarge**：8 vCPU，30 GiB 内存，搭载 1 块 NVIDIA A10 GPU（24GB 显存）。"
+          },
+          "gpu_disk": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须搭配 ESSD PL2 及以上级别的系统盘启动"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q064",
+    "category": "cross_document",
+    "query": "PL0和PL1两类盘的IOPS与吞吐上限各是多少？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pl0": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 10000，最高吞吐 180 MB/s。"
+          },
+          "pl1": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 50000，最高吞吐 350 MB/s。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pl0": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 10000，最高吞吐 180 MB/s。"
+          },
+          "pl1": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 50000，最高吞吐 350 MB/s。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q065",
+    "category": "cross_document",
+    "query": "PL1与PL2的IOPS和吞吐上限怎样对比，PL2支持哪些实例？",
+    "sources": [
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pl1": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 50000，最高吞吐 350 MB/s。"
+          },
+          "pl2": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 100000，最高吞吐 750 MB/s。"
+          },
+          "pl2_compat": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "仅支持挂载于 g8a、gn7i 及 16 vCPU 以上规格的 c7 实例。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pl1": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 50000，最高吞吐 350 MB/s。"
+          },
+          "pl2": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最高 IOPS 100000，最高吞吐 750 MB/s。"
+          },
+          "pl2_compat": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "仅支持挂载于 g8a、gn7i 及 16 vCPU 以上规格的 c7 实例。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q066",
+    "category": "cross_document",
+    "query": "RDS基础版的节点架构和高可用版在主区故障时的VIP切换行为分别是什么？",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_basic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "单节点部署，无备用节点"
+          },
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_basic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "单节点部署，无备用节点"
+          },
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q067",
+    "category": "cross_document",
+    "query": "同VPC内网默认通不通，RDS白名单还需额外加入什么来源信息？",
+    "sources": [
+      "ecs_network_security.md",
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "samevpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "内网是默认完全互通的（不受网段限制，但受安全组控制）。"
+          },
+          "rds_whitelist": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "将访问它的 ECS 实例的私网 IP（如 `10.0.0.15`）或者所在的 VPC 网段（如 `10.0.0.0/16`）添加到 RDS 的访问白名单中。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "samevpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "内网是默认完全互通的（不受网段限制，但受安全组控制）。"
+          },
+          "rds_whitelist": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "将访问它的 ECS 实例的私网 IP（如 `10.0.0.15`）或者所在的 VPC 网段（如 `10.0.0.0/16`）添加到 RDS 的访问白名单中。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q068",
+    "category": "cross_document",
+    "query": "ECS连RDS时地域VPC要满足什么条件，数据库安全组允许的来源和MySQL端口是什么？",
+    "sources": [
+      "ecs_network_security.md",
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "rds_network": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须位于**同一个地域（如华北2 北京）**且**同一个专有网络 VPC（如 vpc-prod-beijing）**内。"
+          },
+          "sg_db": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_network_security.md",
+            "required_quote": "仅允许源安全组为 `sg-web-prod` 的实例，通过内网访问 TCP `3306` 端口。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": false,
+        "facts": {
+          "rds_network": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须位于**同一个地域（如华北2 北京）**且**同一个专有网络 VPC（如 vpc-prod-beijing）**内。"
+          },
+          "sg_db": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_network_security.md",
+            "required_quote": "仅允许源安全组为 `sg-web-prod` 的实例，通过内网访问 TCP `3306` 端口。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q069",
+    "category": "cross_document",
+    "query": "ECS访问RDS时地域网络、白名单、出方向端口三项要求都列出。",
+    "sources": [
+      "rds_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "rds_network": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须位于**同一个地域（如华北2 北京）**且**同一个专有网络 VPC（如 vpc-prod-beijing）**内。"
+          },
+          "rds_whitelist": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "将访问它的 ECS 实例的私网 IP（如 `10.0.0.15`）或者所在的 VPC 网段（如 `10.0.0.0/16`）添加到 RDS 的访问白名单中。"
+          },
+          "rds_egress": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "确保放行目标为 RDS 内网 IP、目标端口为 **TCP 3306 (MySQL)** 或 **TCP 5432 (PostgreSQL)** 的流量。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "rds_network": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "必须位于**同一个地域（如华北2 北京）**且**同一个专有网络 VPC（如 vpc-prod-beijing）**内。"
+          },
+          "rds_whitelist": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "将访问它的 ECS 实例的私网 IP（如 `10.0.0.15`）或者所在的 VPC 网段（如 `10.0.0.0/16`）添加到 RDS 的访问白名单中。"
+          },
+          "rds_egress": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "确保放行目标为 RDS 内网 IP、目标端口为 **TCP 3306 (MySQL)** 或 **TCP 5432 (PostgreSQL)** 的流量。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q070",
+    "category": "cross_document",
+    "query": "跨VPC连接需要什么服务，EIP能不能跨地域绑定？",
+    "sources": [
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "crossvpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "生产环境 `vpc-prod-beijing` 的 ECS 默认绝对无法访问开发环境。必须配置 **云企业网 (CEN)** 实现路由打通。"
+          },
+          "eip_region": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "北京的 EIP 只能绑定给北京地域的 ECS，**严禁跨地域绑定**。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "crossvpc": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "生产环境 `vpc-prod-beijing` 的 ECS 默认绝对无法访问开发环境。必须配置 **云企业网 (CEN)** 实现路由打通。"
+          },
+          "eip_region": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "北京的 EIP 只能绑定给北京地域的 ECS，**严禁跨地域绑定**。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q071",
+    "category": "cross_document",
+    "query": "共享带宽要求怎样改计费，按流量模式是收进方向还是出方向？",
+    "sources": [
+      "billing_and_refund_policy.md",
+      "ecs_network_security.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "shared_bandwidth": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_network_security.md",
+            "required_quote": "“按固定带宽”计费，无法加入共享带宽，必须先变更为“按使用流量”计费。"
+          },
+          "traffic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "出网流量 (Outbound)** 按 GB 计费（例如 0.8 元/GB）。**入网流量 (Inbound) 免费"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": false,
+        "facts": {
+          "shared_bandwidth": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_network_security.md",
+            "required_quote": "“按固定带宽”计费，无法加入共享带宽，必须先变更为“按使用流量”计费。"
+          },
+          "traffic": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "出网流量 (Outbound)** 按 GB 计费（例如 0.8 元/GB）。**入网流量 (Inbound) 免费"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q072",
+    "category": "cross_document",
+    "query": "按量停机想免计算费要满足什么条件，本地盘、云盘和EIP各怎样计费？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "stopped_compute": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "当实例状态变为 `Stopped` 且开启了“停机不收费”时，计算资源（vCPU 和内存）将停止计费。"
+          },
+          "stopped_exclude": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "挂载了**本地盘 (NVMe SSD)** 的实例（如 i4 系列）或带有本地盘的 **GPU 实例 (gn7i)**，**不支持**停机不收费，关机后计算资源依然计费。云盘 (ESSD) 和保留的 EIP 无论是否关机都持续计费。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "stopped_compute": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "当实例状态变为 `Stopped` 且开启了“停机不收费”时，计算资源（vCPU 和内存）将停止计费。"
+          },
+          "stopped_exclude": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "挂载了**本地盘 (NVMe SSD)** 的实例（如 i4 系列）或带有本地盘的 **GPU 实例 (gn7i)**，**不支持**停机不收费，关机后计算资源依然计费。云盘 (ESSD) 和保留的 EIP 无论是否关机都持续计费。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q073",
+    "category": "cross_document",
+    "query": "五天全退的购买和操作条件、年度次数以及单次实例数限制，一起说明。",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "refund_condition": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "新购的“包年包月”实例，在购买后的 **5 天内**，且实例未发生过降配、续费等操作，支持全额退款。"
+          },
+          "refund_quota": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "每个实名认证账号，每个自然年仅享有 1 次“五天无理由退款”权益（一次最多退订 10 台实例）。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "refund_condition": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "新购的“包年包月”实例，在购买后的 **5 天内**，且实例未发生过降配、续费等操作，支持全额退款。"
+          },
+          "refund_quota": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "每个实名认证账号，每个自然年仅享有 1 次“五天无理由退款”权益（一次最多退订 10 台实例）。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q074",
+    "category": "cross_document",
+    "query": "全退不满足时按什么公式算，退款小于等于零如何处理，欠费数据又保留几天？",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "refund_formula": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "退款金额 = 订单实付金额 - (已使用天数 × 按量付费单价) - (订单实付金额 × 15% 退订手续费)。"
+          },
+          "refund_zero": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "如果按照上述公式计算出的金额小于等于 0，则不予退款。"
+          },
+          "overdue": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "实例将进入“欠费停机”状态（保留数据 15 天）。超过 15 天未充值，实例及挂载的云盘将被**彻底释放（销毁）**。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "refund_formula": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "退款金额 = 订单实付金额 - (已使用天数 × 按量付费单价) - (订单实付金额 × 15% 退订手续费)。"
+          },
+          "refund_zero": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "如果按照上述公式计算出的金额小于等于 0，则不予退款。"
+          },
+          "overdue": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "实例将进入“欠费停机”状态（保留数据 15 天）。超过 15 天未充值，实例及挂载的云盘将被**彻底释放（销毁）**。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q075",
+    "category": "cross_document",
+    "query": "按量包月互转规则和Spot能否转包月，三种模式的转换限制一起核验。",
+    "sources": [
+      "billing_and_refund_policy.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "pay_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持将“按量付费”实例转为“包年包月”实例；但**不支持**将“包年包月”实例转为“按量付费”或“抢占式”实例。"
+          },
+          "spot_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "抢占式实例**绝对不支持**转为包年包月。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "pay_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "支持将“按量付费”实例转为“包年包月”实例；但**不支持**将“包年包月”实例转为“按量付费”或“抢占式”实例。"
+          },
+          "spot_convert": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "抢占式实例**绝对不支持**转为包年包月。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q076",
+    "category": "cross_document",
+    "query": "要跑可中断的临时任务，Spot保护和回收通知各多长，库存不足时怎样选可用区？",
+    "sources": [
+      "billing_and_refund_policy.md",
+      "ecs_troubleshooting_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "spot_protect": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "创建后提供 1 小时的库存与价格保护期。"
+          },
+          "spot_notice": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 5 分钟发送系统事件通知"
+          },
+          "zone_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "建议 GPU 实例迁移至 **可用区 K** 部署。抢占式实例建议开启“可用区随机分配”策略，或选择 **可用区 L**"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "spot_protect": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "创建后提供 1 小时的库存与价格保护期。"
+          },
+          "spot_notice": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 5 分钟发送系统事件通知"
+          },
+          "zone_resolution": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "建议 GPU 实例迁移至 **可用区 K** 部署。抢占式实例建议开启“可用区随机分配”策略，或选择 **可用区 L**"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q077",
+    "category": "cross_document",
+    "query": "低置信度什么时候升级人工，基础与企业支持各自的服务时段和响应时间是多少？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "escalation": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "低于 0.4），或者用户连续两次反馈“未解决”，系统将自动流转至人工兜底。"
+          },
+          "basic_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "工作日 9:00-18:00 响应，一般在 4-8 小时内首次回复。"
+          },
+          "enterprise_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "escalation": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "低于 0.4），或者用户连续两次反馈“未解决”，系统将自动流转至人工兜底。"
+          },
+          "basic_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "工作日 9:00-18:00 响应，一般在 4-8 小时内首次回复。"
+          },
+          "enterprise_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q078",
+    "category": "cross_document",
+    "query": "数据库P1故障多久响应，工单提交需要哪些实例与报错资料？",
+    "sources": [
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "enterprise_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          },
+          "ticket_info": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "完整的**实例 ID (如 i-bp1xxx)**、**地域 (Region)**、**报错信息截图**或**具体的错误码"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "enterprise_support": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "7x24 小时响应，P1 级别故障（如核心数据库宕机）在 15 分钟内响应。"
+          },
+          "ticket_info": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "完整的**实例 ID (如 i-bp1xxx)**、**地域 (Region)**、**报错信息截图**或**具体的错误码"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q079",
+    "category": "cross_document",
+    "query": "维护事件提前多久通知，RDS主节点故障后VIP切换及连接串如何处理？",
+    "sources": [
+      "rds_product_info.md",
+      "ticket_and_support_guide.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": true,
+        "facts": {
+          "maintenance": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 3-7 天发送“实例将发生重启或迁移”的通知。"
+          },
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": true,
+        "facts": {
+          "maintenance": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "提前 3-7 天发送“实例将发生重启或迁移”的通知。"
+          },
+          "rds_failover": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "30 秒内自动将 VIP（虚拟IP）漂移到可用区 L 的备节点上，业务代码无需修改任何连接串即可恢复服务。"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "Q080",
+    "category": "cross_document",
+    "query": "c7.large网卡带宽PPS三项限制和单网卡可加入安全组数量、规则合并方式分别是什么？",
+    "sources": [
+      "ecs_network_security.md",
+      "ecs_product_info.md"
+    ],
+    "checks": {
+      "vector": {
+        "complete": false,
+        "facts": {
+          "c7small_net": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_product_info.md",
+            "required_quote": "最高网络带宽 5 Gbps，最大收发包能力 50 万 PPS，最多支持 2 个 ENI"
+          },
+          "eni_sg": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最多可加入 **5 个安全组**。系统会取这些安全组规则的并集。"
+          }
+        }
+      },
+      "hybrid": {
+        "complete": false,
+        "facts": {
+          "c7small_net": {
+            "present": false,
+            "kind": "missing_frozen_anchor_or_equivalence",
+            "required_source": "ecs_product_info.md",
+            "required_quote": "最高网络带宽 5 Gbps，最大收发包能力 50 万 PPS，最多支持 2 个 ENI"
+          },
+          "eni_sg": {
+            "present": true,
+            "kind": "source_anchor",
+            "evidence": "最多可加入 **5 个安全组**。系统会取这些安全组规则的并集。"
+          }
+        }
+      }
+    }
+  }
+]

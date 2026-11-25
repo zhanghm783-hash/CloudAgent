@@ -1,0 +1,60 @@
+{
+  "n": 32,
+  "cases_sha256": "42763975b298ae6e2c55b6bb277c42dbb766143b04c75a77b5ab1beaf6968bb2",
+  "input_tokens": 308,
+  "embedding_estimated_rmb": 0.00021559999999999998,
+  "embedding_model": "text-embedding-v2",
+  "execution": "Same actual query embedding shared across both original cache implementations; each executes real Milvus queries; no learned judge",
+  "collection_stats_before": {
+    "row_count": 4
+  },
+  "collection_stats_after": {
+    "row_count": 4
+  },
+  "variants": {
+    "baseline": {
+      "hits": 4,
+      "hit_rate": 0.125,
+      "false_hits": 0,
+      "by_kind": {
+        "exact_control": {
+          "n": 4,
+          "hits": 4,
+          "false_hits": 0
+        },
+        "new_negative": {
+          "n": 16,
+          "hits": 0,
+          "false_hits": 0
+        },
+        "new_paraphrase": {
+          "n": 12,
+          "hits": 0,
+          "false_hits": 0
+        }
+      }
+    },
+    "working": {
+      "hits": 15,
+      "hit_rate": 0.46875,
+      "false_hits": 0,
+      "by_kind": {
+        "exact_control": {
+          "n": 4,
+          "hits": 4,
+          "false_hits": 0
+        },
+        "new_negative": {
+          "n": 16,
+          "hits": 0,
+          "false_hits": 0
+        },
+        "new_paraphrase": {
+          "n": 12,
+          "hits": 11,
+          "false_hits": 0
+        }
+      }
+    }
+  }
+}

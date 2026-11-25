@@ -1,0 +1,194 @@
+[
+  {
+    "id": "J001",
+    "query": "云服务器ECS的退款规则是什么？",
+    "expected_cache_index": 0,
+    "kind": "exact_control"
+  },
+  {
+    "id": "J002",
+    "query": "请讲讲ECS云主机的退订规定。",
+    "expected_cache_index": 0,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J003",
+    "query": "云服务器申请退费的基本政策有哪些？",
+    "expected_cache_index": 0,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J004",
+    "query": "ECS产品退款应遵循什么规则？",
+    "expected_cache_index": 0,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J005",
+    "query": "退款要多久到账？",
+    "expected_cache_index": 1,
+    "kind": "exact_control"
+  },
+  {
+    "id": "J006",
+    "query": "退款申请处理完成，多久能拿回钱？",
+    "expected_cache_index": 1,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J007",
+    "query": "退订成功后，款项通常几天退回？",
+    "expected_cache_index": 1,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J008",
+    "query": "退款一般等几个工作日能收到？",
+    "expected_cache_index": 1,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J009",
+    "query": "你们的云计算架构师课程有效期是多久？",
+    "expected_cache_index": 2,
+    "kind": "exact_control"
+  },
+  {
+    "id": "J010",
+    "query": "云计算架构师这门课程能观看多长时间？",
+    "expected_cache_index": 2,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J011",
+    "query": "架构师认证课程的有效期怎么规定？",
+    "expected_cache_index": 2,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J012",
+    "query": "高级云计算架构师课买完后可以使用多久？",
+    "expected_cache_index": 2,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J013",
+    "query": "VPC 专有网络怎么计费？",
+    "expected_cache_index": 3,
+    "kind": "exact_control"
+  },
+  {
+    "id": "J014",
+    "query": "创建专有网络本身要交钱吗？",
+    "expected_cache_index": 3,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J015",
+    "query": "VPC自身以及关联资源如何计费？",
+    "expected_cache_index": 3,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J016",
+    "query": "使用VPC会产生哪些网络费用？",
+    "expected_cache_index": 3,
+    "kind": "new_paraphrase"
+  },
+  {
+    "id": "J017",
+    "query": "查一下我名下有哪些待支付订单。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J018",
+    "query": "我的ECS机器公网IP是什么？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J019",
+    "query": "帮我选购一款GPU产品并给购买入口。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J020",
+    "query": "做一张云数据库宣传图。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J021",
+    "query": "请判断我的实例是不是资源闲置。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J022",
+    "query": "Windows系统能否在2核服务器启动？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J023",
+    "query": "计算型实例最大支持几个ENI？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J024",
+    "query": "NAT网关每小时的具体单价是多少？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J025",
+    "query": "我已经享受过年度退款权益，这次还能用吗？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J026",
+    "query": "机器降配以后再退款有何额外限制？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J027",
+    "query": "退款迟迟未收到，请帮我处理。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J028",
+    "query": "架构师课程过期了能续多久？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J029",
+    "query": "如何排查ECS数据库连接被拒绝？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J030",
+    "query": "请查这笔订单的退款进度。",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J031",
+    "query": "注销账号后能否找回删除的数据？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  },
+  {
+    "id": "J032",
+    "query": "已经续费的ECS是否仍可全额退订？",
+    "expected_cache_index": null,
+    "kind": "new_negative"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "cache_validation_sha256": "42763975b298ae6e2c55b6bb277c42dbb766143b04c75a77b5ab1beaf6968bb2",
+  "working_cache_sha256": "56711c9e34d183712279833f1c964960f997881b02fcb14c05f7a3ccfa35a974",
+  "working_router_sha256": "c1ed91467d5f2cf63bc68af2503e5e4a22b97e6559dfe9471b030ca6bf561e9b",
+  "threshold_similarity": 0.65,
+  "minimum_margin": 0.1,
+  "scope": "Code fixed before validation query scores; no API judge, matched cache ID vs frozen label"
+}

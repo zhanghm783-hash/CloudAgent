@@ -1,0 +1,7 @@
+{
+  "routing": 0.16528,
+  "excluded_capped_run": 0.1406216,
+  "complete_uncapped_retrieval": 1.2753376,
+  "recorded_round_total": 1.5812392000000002,
+  "scope": "Recorded model token usage estimates; embedding and in-flight aborted requests not fully itemized; actual provider bill governs"
+}

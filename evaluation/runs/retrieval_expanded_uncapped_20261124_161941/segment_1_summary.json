@@ -1,0 +1,31 @@
+{
+  "scheduled": 92,
+  "executed": 68,
+  "errors": 0,
+  "input_tokens": 221615,
+  "output_tokens": 92005,
+  "conservative_estimated_rmb": 0.913332,
+  "cases_sha256": "9728ddb0ef2a263381ddd720aa50ef60a02e8fea61617960796230068d590306",
+  "environment_before": {
+    "milvus": {
+      "row_count": 41
+    },
+    "graph": {
+      "nodes": 188,
+      "edges": 230
+    }
+  },
+  "environment_after": {
+    "milvus": {
+      "row_count": 41
+    },
+    "graph": {
+      "nodes": 188,
+      "edges": 230
+    }
+  },
+  "environment_counts_unchanged": true,
+  "grading": "Deferred to local frozen evidence checks; no LLM grader used",
+  "model_cap_tokens": null,
+  "runtime_revision": "v2: removed evaluation-only 512 output token cap; original source untouched"
+}

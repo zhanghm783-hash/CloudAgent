@@ -1,0 +1,11 @@
+{
+  "cases": 32,
+  "cases_sha256": "264313d2f0fd1890ed4cc5ce9fcc07109394b2eba4a100b1e326354106e2522d",
+  "composition": {
+    "exact_controls_reused": 4,
+    "new_paraphrases": 12,
+    "new_negatives": 16
+  },
+  "scope": "Validation queries frozen before examining their vector scores; same four preset answers; not production traffic",
+  "metric": "Actual cache returned hit / all32, wrong matches reported separately; no overwriting development results"
+}

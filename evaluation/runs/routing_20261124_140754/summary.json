@@ -1,0 +1,39 @@
+{
+  "model": "qwen-plus",
+  "cases_sha256": "cac51cd516f02b46d1703e1815a995d3d65b38a213b370b56499450a3fbc6e20",
+  "scheduled": 50,
+  "executed": 50,
+  "correct": 46,
+  "errors": 0,
+  "accuracy_over_all_scheduled": 0.92,
+  "input_tokens": 21201,
+  "output_tokens": 129,
+  "conservative_estimated_rmb": 0.0179928,
+  "dependency_versions": {
+    "langchain-openai": "1.8.5",
+    "langchain-core": "1.8.4",
+    "langgraph": "1.2.24"
+  },
+  "by_category": {
+    "billing_agent": {
+      "count": 10,
+      "correct": 10
+    },
+    "finops": {
+      "count": 10,
+      "correct": 10
+    },
+    "product_agent": {
+      "count": 10,
+      "correct": 7
+    },
+    "promotion_agent": {
+      "count": 10,
+      "correct": 10
+    },
+    "recommendation_agent": {
+      "count": 10,
+      "correct": 9
+    }
+  }
+}

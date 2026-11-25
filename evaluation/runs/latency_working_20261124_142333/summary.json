@@ -1,0 +1,22 @@
+{
+  "variant": "working",
+  "scheduled": 12,
+  "executed": 12,
+  "schedule_sha256": "8bc21704de83464677c077abcfa41fc427bd35d9004a1c453b22a98b24636d1f",
+  "by_arm": {
+    "cache_off": {
+      "n": 6,
+      "successes": 6,
+      "errors": 0,
+      "mean_first_content_ms": 14368.594733348194,
+      "median_first_content_ms": 15197.884050023276
+    },
+    "cache_hit": {
+      "n": 6,
+      "successes": 6,
+      "errors": 0,
+      "mean_first_content_ms": 9.769783326191828,
+      "median_first_content_ms": 9.495750011410564
+    }
+  }
+}

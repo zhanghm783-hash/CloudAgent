@@ -1,0 +1,244 @@
+{
+  "source": "<upstream>/cloud_agent",
+  "copied_modules": [
+    "agent",
+    "app",
+    "mock_data"
+  ],
+  "excluded": [
+    ".env",
+    "__pycache__",
+    ".DS_Store",
+    "front"
+  ],
+  "files": [
+    {
+      "path": "agent/agents/__init__.py",
+      "sha256": "39991103a01d06a36c1ac2906392221b3fde378075d8584c33ec84fb1a3f2dcc"
+    },
+    {
+      "path": "agent/agents/billing_agent.py",
+      "sha256": "73faca107b458a72ca2ccdf710ee00010b4e213efae5f7a4fcdb241c6a52175b"
+    },
+    {
+      "path": "agent/agents/finops_agent.py",
+      "sha256": "81a5552c3e535b0606035a7e6aae99061dcdc2338a257fe659584e9365c1d1bb"
+    },
+    {
+      "path": "agent/agents/orchestrator.py",
+      "sha256": "1b52f94f621b5b10a5d02bebdabd744d43d8537b05fe0914951733c584ed7a95"
+    },
+    {
+      "path": "agent/agents/product_agent.py",
+      "sha256": "4b7a51eabf99bed0d1dc4a9d295dd052d5632325e984fa9a5a5630fcf7b2bc76"
+    },
+    {
+      "path": "agent/agents/promotion_agent.py",
+      "sha256": "20d6323f4251571849eb84f663b91dcf105c81f1240b182881f0807a41e31c5a"
+    },
+    {
+      "path": "agent/agents/recommendation_agent.py",
+      "sha256": "3a281cbd82a76d6db55be98aa69536c22f68f633b942d0278277f9ae753e1e56"
+    },
+    {
+      "path": "agent/agents/test_product_agent.py",
+      "sha256": "929b16b0e6bd2ee27ea5c197e40807eac075236a67390d8873f16446fc489fb0"
+    },
+    {
+      "path": "agent/config/__init__.py",
+      "sha256": "03b9a8a76d9785e083cf148e9334c7c8d5b8fb106446e2df16706defbb70903b"
+    },
+    {
+      "path": "agent/config/mcp_servers.json",
+      "sha256": "9c62fd7b0d3054f2225ab0f8bd4939d449a0a56cc292318b44f3c232aa558fe6"
+    },
+    {
+      "path": "agent/config/settings.py",
+      "sha256": "d7fbcdb3d5b3aa8489c4359ea35ad94aa81051e8098da6cc5872a736d7e53c57"
+    },
+    {
+      "path": "agent/conftest.py",
+      "sha256": "2388eb085c9de6a7710d6d299bdde407063af92ae9ac882cea8368b6579f646b"
+    },
+    {
+      "path": "agent/core/__init__.py",
+      "sha256": "7d255822ca1e7341b5f236227f873e298dc41ede7face0abd6e5de7f9d405e38"
+    },
+    {
+      "path": "agent/core/graph/__init__.py",
+      "sha256": "138bc6d31cb761bc47c3487d994b5e731e190051f7e9516c719f1a22f82569c6"
+    },
+    {
+      "path": "agent/core/graph/client.py",
+      "sha256": "3f17183d12e844a24a2e58c25896a9f57ec266bb2533eda3f9c1ce1df33b2480"
+    },
+    {
+      "path": "agent/core/graph/ingestor.py",
+      "sha256": "87e401ef046a69643d5d93b7e0511b3809d720952ed0da5b502fcc65adb37e32"
+    },
+    {
+      "path": "agent/core/graph/models.py",
+      "sha256": "ff0871f3a0289df5a66427605459128ca3689da5478e61ed180e8577b2050c8d"
+    },
+    {
+      "path": "agent/core/graph/parser.py",
+      "sha256": "f8945430bb2f8061118d738c4ed2b020685938890fd61a6f712b7c7a52922a19"
+    },
+    {
+      "path": "agent/core/mcp/__init__.py",
+      "sha256": "aeac6e61a07a22382be9a46a2bcabd54128cf2fe03de9d817add3baaae1b15be"
+    },
+    {
+      "path": "agent/core/mcp/mcp_manager.py",
+      "sha256": "ad1936daf17fc65ce6bc83ff8273ae26dd8c986424413f02bfbbebc93b1abb0e"
+    },
+    {
+      "path": "agent/core/memory/__init__.py",
+      "sha256": "c2af69c99933252d951fe0b62e6d124b99474ba0910cf7218908c5fb2e112731"
+    },
+    {
+      "path": "agent/core/memory/long_term.py",
+      "sha256": "409131c1bf10686aa46739a382491b9a575abf4d1e7a1858842275613749a796"
+    },
+    {
+      "path": "agent/core/memory/memory_manager.py",
+      "sha256": "1c0b1c7220e019ddf1c7f56904b858de835e86c61027f305cd66f181e1318879"
+    },
+    {
+      "path": "agent/core/memory/preference_extractor.py",
+      "sha256": "d15d5c51aa9f060de0e1ea351f6c56d87b5505af7c67deab1124d81e045d43ce"
+    },
+    {
+      "path": "agent/core/memory/short_term.py",
+      "sha256": "bf54c5165829d72b63a4db63c6c2959432748330c35c443aa884cacffe5f8d44"
+    },
+    {
+      "path": "agent/core/workflow/__init__.py",
+      "sha256": "7c1396c72103d6d265b97516931946164288364ac216da404509850ff1d18d0a"
+    },
+    {
+      "path": "agent/core/workflow/graph_manager.py",
+      "sha256": "30b8e79b7f7682754b90150cb75e7c9a1c365a04499de8a6fe306b3e8609410c"
+    },
+    {
+      "path": "agent/core/workflow/state.py",
+      "sha256": "632b58da2e8f10148840e7cf8c0b6d6081c6b3f1de4f986fa77eb50684d06a5d"
+    },
+    {
+      "path": "agent/database/init_mock_data.sql",
+      "sha256": "ef4c43602dfea86c7f4c4360b2f3fe8a7c343bd2f7718f31e0a4e3156332ac0d"
+    },
+    {
+      "path": "agent/main.py",
+      "sha256": "da6739033f12848fb44f227cd41a4b73e0a6f3e0aaf2f62000908b0424b37dab"
+    },
+    {
+      "path": "agent/mcp_servers/__init__.py",
+      "sha256": "71f985dff0024362e69e3bedda2e47ad8405f73df9bfdffdfb43dc589e1b7f22"
+    },
+    {
+      "path": "agent/mcp_servers/cloud_platform_server.py",
+      "sha256": "d7602de729c74eed0c6bf69946d45e8fc7abf1730b49670c59a89487a222c807"
+    },
+    {
+      "path": "agent/requirements.txt",
+      "sha256": "33f42fdddcdd8ffe7def57c0cf52c474e2b74cb7c1245d4382d19d1da587d781"
+    },
+    {
+      "path": "agent/test/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "agent/test/build_kg.py",
+      "sha256": "9a4b3c8e10d36045658ce8351e85b0671f01f076ae34b8ee400b4ffe39271b38"
+    },
+    {
+      "path": "agent/test/graphrag_chat.py",
+      "sha256": "418db21aeddc0b2bedd195d4ad7c75932287048572fe311e61663908d34872f5"
+    },
+    {
+      "path": "agent/test/milvus_rag.py",
+      "sha256": "b1c6b769840afb480e199e4bc3540d78bb5f6345c86b588c5533d489230a4576"
+    },
+    {
+      "path": "agent/test/test_db_tools.py",
+      "sha256": "2c8e5e5b96fde7d527a5f9899cce21b6afa98b7afe7477de40858dcf644c54cd"
+    },
+    {
+      "path": "agent/test_multi_turn.py",
+      "sha256": "ef7260238da94e09b1e3d7e34fafd4372b480d82ee13a772d61a059aeabb3008"
+    },
+    {
+      "path": "agent/tools/graph_tool.py",
+      "sha256": "af3fd61b2285df231305e09699e6d1ba4e5c642bcbaf6e66ea94ab8298d0867a"
+    },
+    {
+      "path": "agent/tools/vector_tool.py",
+      "sha256": "5c2e8d3e5410cbb39046633c7d21904458afd18d1d6259b8c7d0b93f49339717"
+    },
+    {
+      "path": "app/app_config/settings.py",
+      "sha256": "99bfa4530dfca0ab3a78152e08921460b119e829fa86da6fe6dfbd76632abf91"
+    },
+    {
+      "path": "app/app_main.py",
+      "sha256": "566c081fbb8e5be9cfdec280f9d37f4adb1f8042ccf6fd60df3e918cb6657d79"
+    },
+    {
+      "path": "app/infra/cache.py",
+      "sha256": "5299fd82d9ff09248ba7dc4fd4d6fb619698203b722dcde4e69fd65002054097"
+    },
+    {
+      "path": "app/preload_cache.py",
+      "sha256": "b1db183fb27f4dc93b41032424ad28d57c5b045ad30178bdca452fe558e85867"
+    },
+    {
+      "path": "app/router/chat.py",
+      "sha256": "b376c3d193ddd71b0ea24a6974872c1d8abf45d4aa4773d74b1f2acf7ba5bfee"
+    },
+    {
+      "path": "app/schemas/chat.py",
+      "sha256": "30222c88e68e40f4c46361167c7501c816826e202f2d8d9daa62b7310a324158"
+    },
+    {
+      "path": "app/service/chat_service.py",
+      "sha256": "c753078368013d887a651ef57ae1a92947e3462f45beec534081f81ccbbc3ff6"
+    },
+    {
+      "path": "mock_data/billing_and_refund_policy.json",
+      "sha256": "d004d52acecc6f5fbe56412c1fa8d8e17cb431bc99c33e1292944572519ca378"
+    },
+    {
+      "path": "mock_data/billing_and_refund_policy.md",
+      "sha256": "0cae213a05077805b9852d4c761d6ed8e1a5a9760c9b703dc0bc77c54c737dde"
+    },
+    {
+      "path": "mock_data/ecs_network_security.json",
+      "sha256": "0665d37881ae448433e56087e82ec6b269e10d3ace123eb0b737af2bc266fdef"
+    },
+    {
+      "path": "mock_data/ecs_network_security.md",
+      "sha256": "369e58d00728ad0ce37b71c5721af75404ef0897e255bdee284f37bdd26a3cb7"
+    },
+    {
+      "path": "mock_data/ecs_product_info.json",
+      "sha256": "75a737d51dc3823dcdd2fe5ecd816b414c8ebd3908a3417ef0b9702a7206013b"
+    },
+    {
+      "path": "mock_data/ecs_product_info.md",
+      "sha256": "85e80332e27b48031a7892441cdb0cffd369d9b8d30a5e91e36034400c4b85e4"
+    },
+    {
+      "path": "mock_data/ecs_troubleshooting_guide.md",
+      "sha256": "dd47c911c9fb0069b4842ed70ff82247128b6266ac0cf5559c9b03216f9f340b"
+    },
+    {
+      "path": "mock_data/rds_product_info.md",
+      "sha256": "b5de21263322dd4fb9b9f95ed28df99c098d8a4e30bb3587fd678b2872129574"
+    },
+    {
+      "path": "mock_data/ticket_and_support_guide.md",
+      "sha256": "905c5d0f3a5061348cc18cf999d9700d243c7eba297cfc3582c7c492743f8ef1"
+    }
+  ]
+}

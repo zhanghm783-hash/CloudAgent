@@ -1,0 +1,27 @@
+--- baseline/app/infra/cache.py
++++ working/app/infra/cache.py
+@@ -123,7 +123,7 @@
+             hit = results[0][0] if results[0] else None
+             if not hit:
+                 return None
+-            distance = float(hit.get("distance", 1.0))
++            distance = 1.0 - float(hit.get("distance", -1.0))  # COSINE similarity -> cosine distance
+             if distance > L1_SEMANTIC_DISTANCE_THRESHOLD:
+                 return None
+             entity = hit.get("entity", {})
+--- baseline/agent/agents/orchestrator.py
++++ working/agent/agents/orchestrator.py
+@@ -58,9 +58,10 @@
+ 5. "finops_agent_trigger" : 当用户表达“账单太贵”、“需要降本增效”、“资源闲置”、“帮我优化一下成本/服务器”等意图时选择此项。
+ 
+ 路由细则（高优先级）：
+-- 用户问“某业务场景该选哪个实例/规格是否够用/推荐具体型号”（如 Java + MySQL，8核16G够不够）时，必须路由到 product_agent。
+-- 只有在用户明确要求“深度调研报告/长篇架构对比/竞品调研文档/详细评估报告”时，才路由到 deep_research_agent。
+-- “推荐商品/推荐型号/选型建议/买哪款合适”默认属于 recommendation_agent，不要归给 product_agent。
++- 通用计费、退款条件、手续费、停机收费等政策和概念问题属于 product_agent；只有查询当前用户自己的订单记录、支付状态、实例清单时才选择 billing_agent。
++- “推荐商品/推荐型号/选型建议/买哪款合适/采购/购买链接”属于 recommendation_agent；提到活动链接本身不等于用户要推广。
++- promotion_agent 用于用户要分享产品、赚佣金、营销推广或生成广告海报；购买行为与推广行为按用户的实际目的区分。
++- 当本轮问题省略主语时，结合背景记忆补足意思。复杂技术报告仍根据当前服务范围选择 product_agent。
+ 
+ 【背景记忆】：
+ {memory_context}

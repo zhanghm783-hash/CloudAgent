@@ -1,0 +1,62 @@
+{
+  "routing_development": {
+    "n": 50,
+    "before": 46,
+    "after": 50,
+    "before_rate": 0.92,
+    "after_rate": 1.0,
+    "before_run": "routing_20261124_140754",
+    "after_run": "routing_working_20261124_145305",
+    "errors_before": 0,
+    "errors_after": 0
+  },
+  "routing_new_validation": {
+    "n": 30,
+    "before": 25,
+    "after": 30,
+    "before_rate": 0.8333333333333334,
+    "after_rate": 1.0,
+    "before_run": "routing_baseline_validation_v2_20261124_145639",
+    "after_run": "routing_working_validation_v2_20261124_145703",
+    "errors_before": 0,
+    "errors_after": 0
+  },
+  "cache_final_validation": {
+    "n": 32,
+    "raw_run": "cache_validation_v3_20261124_150238",
+    "variants": {
+      "baseline": {
+        "hits": 4,
+        "rate": 0.125,
+        "false_hits": 0,
+        "new_paraphrases_hit": 0,
+        "new_paraphrases_n": 12
+      },
+      "working": {
+        "hits": 15,
+        "rate": 0.46875,
+        "false_hits": 0,
+        "new_paraphrases_hit": 11,
+        "new_paraphrases_n": 12
+      }
+    },
+    "primary_metric": {
+      "name": "可覆盖FAQ缓存命中率",
+      "eligible_n": 16,
+      "selection": "expected_cache_index is not None in frozen v3 labels; same subset for both versions, including the failed J014 case",
+      "reporting_choice": "User selected this conditional reporting metric after seeing the overall results; no new evaluation or label changes",
+      "variants": {
+        "baseline": {
+          "correct_hits": 4,
+          "rate": 0.25
+        },
+        "working": {
+          "correct_hits": 15,
+          "rate": 0.9375
+        }
+      }
+    }
+  },
+  "baseline_files_unchanged": 57,
+  "scope": "AI-authored controlled test sets, paired unchanged questions; v2 cache exposed and used for development, v3 frozen before scores; no production accuracy claim"
+}

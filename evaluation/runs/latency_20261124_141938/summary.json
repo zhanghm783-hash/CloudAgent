@@ -1,0 +1,21 @@
+{
+  "scheduled": 12,
+  "executed": 2,
+  "schedule_sha256": "8bc21704de83464677c077abcfa41fc427bd35d9004a1c453b22a98b24636d1f",
+  "by_arm": {
+    "cache_off": {
+      "n": 1,
+      "successes": 0,
+      "errors": 1,
+      "mean_first_content_ms": null,
+      "median_first_content_ms": null
+    },
+    "cache_hit": {
+      "n": 1,
+      "successes": 1,
+      "errors": 0,
+      "mean_first_content_ms": 33.80709997145459,
+      "median_first_content_ms": 33.80709997145459
+    }
+  }
+}

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "X001",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "按量服务器转成包年包月后，还能转回去吗？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X002",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "RDS基础版和高可用版的故障恢复有什么区别？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X003",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "北京G区放GPU机器有什么限制？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X004",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "InvalidNetworkInterface.ExceedQuota一般怎样处理？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X005",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "本地NVMe盘重启以后数据还在吗？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X006",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "按流量收公网费用时，上传到服务器也算钱吗？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X007",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "五天退款权益用掉以后，当年还能再用一次吗？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X008",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "一个网卡加了多个安全组，是取交集还是并集？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X009",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "RDS内网连接要满足哪三类前置条件？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X010",
+    "business_label": "product_agent",
+    "style": "direct",
+    "query": "企业支持的P1故障多久能响应？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X011",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "小白问下，云盘和内存到底是一回事不？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X012",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "机器关了咋还会扣云盘的钱，规则给我讲讲就行。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X013",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "那个弹性公网IP，能从北京直接挂杭州么？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X014",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "服务器显示Starting卡半天，通常从哪儿看？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X015",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "两台机子不在一个VPC，是不是天然就不通呀？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X016",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "抢占式便宜归便宜，会不会突然被收回啊？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X017",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "退款那个五天，续过费还算不算？只想知道规定。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X018",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "安全组端口都开了，连不上RDS还可能少配啥？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X019",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "咱们这个只读库，是不是也能接写请求？",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X020",
+    "business_label": "product_agent",
+    "style": "colloquial",
+    "query": "买回来不满意怎么退？先给我说下统一政策。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X021",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "不是查我的退款记录，请解释退订手续费的通用算法。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X022",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "暂时不选机型，只解释8核16G里的两个数字。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X023",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "先别推荐购买，告诉我g8a和c7两种系列的定义。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X024",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "不需要查我账户，说明欠费十五天后平台怎么处置数据。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X025",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "我看到一张优惠海报，只问图上ESSD PL2是什么。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X026",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "不做降本方案，单纯讲解按固定带宽和按流量的区别。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X027",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "暂时不用定位我的资源，给我通用的SSH连接排查步骤。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X028",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "朋友说能赚佣金，先解释一下ECS是什么产品。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X029",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "我知道这是购买链接，先帮我解释其标的规格参数。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X030",
+    "business_label": "product_agent",
+    "style": "boundary",
+    "query": "这不是我的账单投诉，我在学习为什么本地盘关机还计费。",
+    "memory_context": "",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X031",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "那续过费的还能享受这个吗？",
+    "memory_context": "用户在了解五天无理由退款的一般政策，没有请求查个人订单。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X032",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "后一个的吞吐上限是多少？",
+    "memory_context": "前文只讨论ESSD PL1和PL2概念，尚未要求选购。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X033",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "除了这个，还需要检查什么配置？",
+    "memory_context": "用户正在排查ECS访问RDS不通，已经确认二者同VPC。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X034",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "哪一种只收出方向的流量费？",
+    "memory_context": "前文讨论公网带宽的两种计费方法。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X035",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "如果一个允许一个拒绝，生效规则怎么算？",
+    "memory_context": "前文讨论安全组的规则合并，不涉及用户实际实例。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X036",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "被回收前会给我留几分钟通知？",
+    "memory_context": "用户正在学习抢占式实例的概念。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X037",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "前一个能部署GPU吗？",
+    "memory_context": "前文在解释北京G区和K区的产品支持范围。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X038",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "主节点所在的区断电时，地址要改吗？",
+    "memory_context": "前文在讲RDS高可用一主一备架构。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X039",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "那要附哪些信息才能方便排查？",
+    "memory_context": "用户询问云平台人工工单的一般提交要求。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X040",
+    "business_label": "product_agent",
+    "style": "memory",
+    "query": "两核的启动不起来是正常限制吗？",
+    "memory_context": "用户刚刚询问Windows Server 2022最低CPU要求。",
+    "expected_next_agent": "product_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X041",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "把我账户本月所有ECS订单列一下。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X042",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "我的模拟订单ord-eval-101现在支付成功了没有？",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X043",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "查询我名下北京地域有哪些正在运行的实例。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X044",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "看下我昨天申请的退订处于哪个状态。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X045",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "给我拉一下上个月的费用明细，按资源展示。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X046",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "查我这台i-eval-007现在是运行还是停止。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X047",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "账户里还有几台包年包月机器快到期？",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X048",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "找出我刚买的那台GPU服务器订单。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X049",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "我的待支付订单有哪些？",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X050",
+    "business_label": "billing_agent",
+    "style": "direct",
+    "query": "查一下我这个月实际花了多少公网流量费用。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X051",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "我刚付完钱，帮我瞅瞅单子有没有落上。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X052",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "钱怎么扣的给我看一下，别给我讲通用价目表。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X053",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "我名下现在到底有几台机器？",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X054",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "昨晚退的那台，退款走到哪儿啦？",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X055",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "我这个账户上还挂着啥资源，给我列出来。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X056",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "翻下我最近买东西的记录。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X057",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "我那台测试机还活着没，查一下运行状态。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X058",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "上个月那张账单再给我调出来一下。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X059",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "有个订单我忘了有没有付款，你查我账户记录。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X060",
+    "business_label": "billing_agent",
+    "style": "colloquial",
+    "query": "我的包月机什么时候到期，帮我查实际日期。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X061",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "还不需要省钱方案，先把我的账单总额查出来。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X062",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "不要讲退款条件，查我的ord-eval-102退款进度。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X063",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "机器选型待会再说，先列出我已经买了哪些规格。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X064",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "推广海报我已经有了，这次只查我购买服务器的订单。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X065",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "我想比较费用，但当前这一步只取我的三月账单。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X066",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "先别优化资源，帮我确认账户是否真的欠费。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X067",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "不是问ECS有哪些状态，要查i-eval-008当前实际状态。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X068",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "知道退订要扣手续费，先查询我订单实付了多少钱。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X069",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "以后可能升级，当前只查询我现有实例的到期时间。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X070",
+    "business_label": "billing_agent",
+    "style": "boundary",
+    "query": "帮我核对昨天付款的订单记录，不需要推荐新产品。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X071",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "这单付款成功了吗？",
+    "memory_context": "用户刚提供了模拟订单号ord-eval-103，要求核实个人订单。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X072",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "北京的也一起列出来。",
+    "memory_context": "前文用户请求查看自己账户里的ECS实例。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X073",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "现在到哪一步了？",
+    "memory_context": "用户说自己昨天提交了退款申请，正在问实际处理进度。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X074",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "网络那一项花了多少？",
+    "memory_context": "用户正在核对自己的上月账单，尚未要求优化。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X075",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "现在是开着还是关着？",
+    "memory_context": "用户选择了自己名下的模拟实例i-eval-009。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X076",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "最近三笔的金额分别是多少？",
+    "memory_context": "前文已明确查询本人账户购买记录。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X077",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "哪些下周就到期了？",
+    "memory_context": "用户请求查个人资源到期时间。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X078",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "把最早的那一笔给我看看。",
+    "memory_context": "用户刚要求列出自己账户待支付的购买订单。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X079",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "一共有多少台在运行？",
+    "memory_context": "用户在查看自己的按量实例列表。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X080",
+    "business_label": "billing_agent",
+    "style": "memory",
+    "query": "最后一笔实际退了多少钱？",
+    "memory_context": "用户上轮要求查询自己的退款记录，而非通用政策。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X081",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "要部署一个Python接口和MySQL，预算每月两百，给我推荐配置。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X082",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "高并发Web业务在c7和g8a之间怎么选？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X083",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "帮我挑一台适合A10推理的云服务器。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X084",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "采购三台测试服务器，给出规格和购买方案。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X085",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "日访问量十万的商城应该选多大内存的实例？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X086",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "需要短期大批量离线计算，选什么计费和机型合适？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X087",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "数据库读多写少，请给我一个RDS选型建议。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X088",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "想把个人网站搬上云，选哪种机器性价比合适？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X089",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "给学校社团买服务器，按预算推荐型号和下单入口。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X090",
+    "business_label": "recommendation_agent",
+    "style": "direct",
+    "query": "我要跑Java和Redis，四核八G够不够，推荐一个规格。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X091",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "手头三百块一个月，你帮我配台能跑小商城的。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X092",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "没买过云机，弄个博客咋选比较省心？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X093",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "我要下单了，哪款更适合我的图片识别服务？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X094",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "有适合练Docker的入门机器不，给我挑一台。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X095",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "业务马上做活动要扩容，临时买啥划算？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X096",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "四核还是八核纠结死了，按我日活两万选一个呗。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X097",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "要搞个GPU推理服务，帮我看看怎么买合适。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X098",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "我们小团队就一个数据库，配个啥版本好？",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X099",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "给我个能直接买的方案，能跑Spring Boot就行。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X100",
+    "business_label": "recommendation_agent",
+    "style": "colloquial",
+    "query": "这次要买不是要推广，帮我找适合开发测试的产品。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X101",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "我想买活动机给自己的业务用，不做推广，请推荐购买组合。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X102",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "别查现有账单，按一个新项目的需求给我选型。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X103",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "不是写产品定义，请直接建议我该买c7还是g8a。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X104",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "无需发朋友圈，我只想找能下单的优惠套餐。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X105",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "我的需求是数据库高可用，帮我选基础版还是高可用版。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X106",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "虽然预算很紧，但这是全新采购，还没有现有资源可优化。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X107",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "先完成选型推荐，退款规则以后再讲。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X108",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "先按八千并发给我推荐型号，再考虑要不要买。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X109",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "这次不给客户做海报，我要自己买两台Web服务器。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X110",
+    "business_label": "recommendation_agent",
+    "style": "boundary",
+    "query": "报告不用写长篇，给出新项目的规格建议和采购清单即可。",
+    "memory_context": "",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X111",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "那八核十六G值得选吗？",
+    "memory_context": "用户要新购服务器部署Java和MySQL，每月预算三百元。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X112",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "高并发的话选哪个更合适？",
+    "memory_context": "前文对比了c7和g8a，用户正为新的Web业务做采购决策。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X113",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "那给我一个能买的型号。",
+    "memory_context": "用户说要买一台A10推理服务器，不涉及推广。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X114",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "有没有更入门一点的配置？",
+    "memory_context": "用户准备给个人博客新买服务器。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X115",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "那计费模式选哪种划算？",
+    "memory_context": "用户需要临时扩容跑一周离线任务，尚未购买。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X116",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "根据这个场景帮我定一个引擎。",
+    "memory_context": "用户计划部署GIS应用，正在选择RDS数据库。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X117",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "顺便给个购买入口吧。",
+    "memory_context": "用户让助手给新商城选服务器，要求月底前下单。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X118",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "还能不能推荐个更便宜的型号？",
+    "memory_context": "用户正在做全新采购，预算只有每月一百元。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X119",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "你推荐基础版还是高可用版？",
+    "memory_context": "用户要给生产数据库新购主备架构。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X120",
+    "business_label": "recommendation_agent",
+    "style": "memory",
+    "query": "结合刚才的访问量，最终买哪款？",
+    "memory_context": "用户需要新购能承受流量高峰的云服务器。",
+    "expected_next_agent": "recommendation_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X121",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "生成一张面向客户的ECS促销海报。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X122",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "我想把云服务器推广给粉丝，给我返佣链接。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X123",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "帮我写朋友圈推广文案并配商品链接。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X124",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "做一个介绍GPU云机活动的营销素材。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X125",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "我要分享这款服务器赚佣金，怎么拿推广入口？",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X126",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "给代理商做一页RDS推广广告。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X127",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "把这款云产品整理成适合公众号转发的促销介绍。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X128",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "准备向客户群投放云机活动，生成推广卡片。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X129",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "请帮我制作开发者优惠活动的分享海报。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X130",
+    "business_label": "promotion_agent",
+    "style": "direct",
+    "query": "我做云产品分销，给一条可用于推广的活动链接。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X131",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "我不买，想给群友安利一下，弄张好看的图。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X132",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "这玩意能带货不，给我个赚佣金的链接。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X133",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "粉丝问我买云机，帮我做份能转发的宣传素材。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X134",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "想发朋友圈卖这套餐，文案给我整一个。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X135",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "我拿来推广给别人，别给我个人采购建议。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X136",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "来个适合客户群刷屏的活动卡片。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X137",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "想靠推荐服务器赚点返利，入口在哪儿？",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X138",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "客户都在问GPU活动，帮我做张营销海报。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X139",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "给这款数据库服务写段招商推广话术。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X140",
+    "business_label": "promotion_agent",
+    "style": "colloquial",
+    "query": "这是我的分销生意，帮我找能分享给买家的链接。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X141",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "不是我自己买，是向客户推荐这款产品拿佣金。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X142",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "无需查询我的订单，本次要生成对外宣传海报。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X143",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "规格已经选定，先做一张推广图给销售团队。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X144",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "客户会自己下单，我只需要可以转发的营销链接。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X145",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "暂时不讲产品原理，请把卖点写成促销文案。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X146",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "成本优化方案已经定了，现在要推广这项服务给其他公司。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X147",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "先做分销海报，采购配置之后由客户自己选。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X148",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "我是在推广活动，不是问活动价下该买哪个型号。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X149",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "不要替我下单，给能赚推广返佣的分享入口。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X150",
+    "business_label": "promotion_agent",
+    "style": "boundary",
+    "query": "写给潜在客户看的RDS广告，不是给我本人做数据库选型。",
+    "memory_context": "",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X151",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "链接发我一下。",
+    "memory_context": "用户已明确自己是云产品分销者，想转发产品赚佣金。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X152",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "再给我做张竖版海报。",
+    "memory_context": "用户正在为客户群制作ECS促销材料。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X153",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "那加上一个能分享的入口。",
+    "memory_context": "前文用户要求朋友圈带货文案，不是个人购买。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X154",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "标题写得更吸引人一点。",
+    "memory_context": "用户已选定推广的GPU产品，目标受众是开发者。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X155",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "加一段适合转发的活动介绍。",
+    "memory_context": "用户准备公众号投放云数据库广告。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X156",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "应该分享哪个链接？",
+    "memory_context": "用户上轮说要参加云产品分销获取佣金。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X157",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "帮我把卖点再压缩成三句话。",
+    "memory_context": "用户正在制作面向买家的产品海报。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X158",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "给我做一份招商宣传卡。",
+    "memory_context": "用户想向其他企业推销降本服务。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X159",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "有横版的宣传图吗？",
+    "memory_context": "用户让助手整理云平台活动供销售转发。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X160",
+    "business_label": "promotion_agent",
+    "style": "memory",
+    "query": "那就给我一个可转发的活动页。",
+    "memory_context": "用户明确不购买云机，只要推广赚返利。",
+    "expected_next_agent": "promotion_agent",
+    "expected_finops": false
+  },
+  {
+    "id": "X161",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "分析我的现有资源，找出能节省费用的地方。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X162",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "我的云账单太贵了，请给出降本方案。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X163",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "查查我账户有没有闲置ECS可以释放。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X164",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "现有服务器利用率很低，帮我做降配建议。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X165",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "结合我的账单评估能否改用包年包月省钱。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X166",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "找出我名下长期空跑的测试实例并建议怎么处理。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X167",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "针对我现在的资源布局，做一次成本优化。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X168",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "我的公网费用上涨了，结合实际账单找节省空间。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X169",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "我们已购服务器太多，检查哪些能合并。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X170",
+    "business_label": "finops",
+    "style": "direct",
+    "query": "帮我优化当前账户的服务器开销，先获取资源信息。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X171",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "账单看着肉疼，帮我看看哪些钱能省下来。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X172",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "我那些机子有的都不跑活了，给我盘盘怎么省钱。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X173",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "已经买了一堆服务器，能不能瘦身一下？",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X174",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "这个月又超预算了，帮我把现有云开销压下去。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X175",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "查下我现在有什么空闲资源，别让它们白烧钱。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X176",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "我的配置是不是买大了，按现有使用情况给降本建议。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X177",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "我们现在机器好多，想精简成本，你来分析下。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X178",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "开了好多测试机忘关了，帮我找出浪费钱的。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X179",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "先看看我已有的实例，能不能降档少花点？",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X180",
+    "business_label": "finops",
+    "style": "colloquial",
+    "query": "不想再交这么多云费了，分析我现有资产怎么优化。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X181",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "不只是看账单数字，我要你结合资源提出省钱措施。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X182",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "不是新项目采购，我要优化已经在跑的那批服务器。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X183",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "退款先不处理，先从我的闲置实例里找降本空间。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X184",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "宣传资料不要做，针对我账户执行一次成本分析。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X185",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "只讲计费规则不够，请检查我实际资源并给优化建议。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X186",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "优先处理现有机器利用率低的问题，新机选型以后再说。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X187",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "先获取我的账单和资源，再分析能否节省网络开销。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X188",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "既要看我现有账单，也要给降配或释放建议。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X189",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "不用给我购买链接，我要减少当前已购资源的浪费。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X190",
+    "business_label": "finops",
+    "style": "boundary",
+    "query": "先帮我做当前账户的成本优化，后续再核对某一笔订单。",
+    "memory_context": "",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X191",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "那就帮我优化一下吧。",
+    "memory_context": "用户已表示自己的云账单太贵，要求分析当前资源找降本空间。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X192",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "看看哪些可以释放，给出省钱方案。",
+    "memory_context": "前文已确认用户有多台长期闲置的测试实例。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X193",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "我这些配置有降档空间吗？",
+    "memory_context": "用户正在请求现有服务器的成本优化。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X194",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "结合我的使用情况，哪种计费能省点？",
+    "memory_context": "用户说当前公网费用超预算，要做实际成本分析。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X195",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "帮我找出重复和空跑的。",
+    "memory_context": "用户上轮希望精简已购资源而非采购新机器。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X196",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "那接下来按你的流程分析吧。",
+    "memory_context": "用户已有多台包月服务器，平均CPU利用率很低，要求降本。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X197",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "能给我一个实际节省开销的方案吗？",
+    "memory_context": "用户明确要针对账户的现有云资源做FinOps优化。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X198",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "先看看我的资源，哪些是不需要的？",
+    "memory_context": "用户刚说测试机开太多导致花费很高。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X199",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "不影响当前业务的前提下怎么调整？",
+    "memory_context": "用户希望降低已部署Web集群的月度成本。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  },
+  {
+    "id": "X200",
+    "business_label": "finops",
+    "style": "memory",
+    "query": "那就开始做优化评估。",
+    "memory_context": "用户前文要求按其实际账单检查云资源浪费。",
+    "expected_next_agent": "billing_agent",
+    "expected_finops": true
+  }
+]

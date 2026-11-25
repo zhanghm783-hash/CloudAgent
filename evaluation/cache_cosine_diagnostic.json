@@ -1,0 +1,30 @@
+{
+  "metric": "COSINE",
+  "source": "https://milvus.io/docs/single-vector-search.md",
+  "rows": [
+    {
+      "query": "云服务器ECS的退款规则是什么？",
+      "matched_question": "云服务器ECS的退款规则是什么？",
+      "cosine_score": 1.0,
+      "baseline_accepts_semantic_score": false
+    },
+    {
+      "query": "退款要多久到账？",
+      "matched_question": "退款要多久到账？",
+      "cosine_score": 1.0,
+      "baseline_accepts_semantic_score": false
+    },
+    {
+      "query": "你们的云计算架构师课程有效期是多久？",
+      "matched_question": "你们的云计算架构师课程有效期是多久？",
+      "cosine_score": 0.9999999403953552,
+      "baseline_accepts_semantic_score": false
+    },
+    {
+      "query": "VPC 专有网络怎么计费？",
+      "matched_question": "VPC 专有网络怎么计费？",
+      "cosine_score": 1.0,
+      "baseline_accepts_semantic_score": false
+    }
+  ]
+}

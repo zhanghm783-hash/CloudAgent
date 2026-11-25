@@ -1,0 +1,7 @@
+{
+  "invalid_for_primary": true,
+  "reason": "Evaluation-only 512 token cap caused generated Cypher truncation; full run stopped, raw retained; rerun whole unchanged frozen cases with original model token default",
+  "executed": 22,
+  "estimated_rmb": 0.1406216,
+  "utc": "2026-11-24T08:19:24.897408+00:00"
+}

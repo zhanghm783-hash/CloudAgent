@@ -1,0 +1,351 @@
+{
+  "routing": {
+    "baseline": {
+      "n": 200,
+      "correct": 193,
+      "rate": 0.965,
+      "wilson_95": [
+        0.9295293884777092,
+        0.9829444579914328
+      ],
+      "raw": "runs\\routing_expanded_baseline_main_20261124_160942\\raw.jsonl",
+      "by_class": {
+        "billing_agent": {
+          "n": 40,
+          "correct": 40
+        },
+        "finops": {
+          "n": 40,
+          "correct": 39
+        },
+        "product_agent": {
+          "n": 40,
+          "correct": 36
+        },
+        "promotion_agent": {
+          "n": 40,
+          "correct": 40
+        },
+        "recommendation_agent": {
+          "n": 40,
+          "correct": 38
+        }
+      },
+      "by_style": {
+        "boundary": {
+          "n": 50,
+          "correct": 49
+        },
+        "colloquial": {
+          "n": 50,
+          "correct": 47
+        },
+        "direct": {
+          "n": 50,
+          "correct": 49
+        },
+        "memory": {
+          "n": 50,
+          "correct": 48
+        }
+      }
+    },
+    "working": {
+      "n": 200,
+      "correct": 198,
+      "rate": 0.99,
+      "wilson_95": [
+        0.9642782382838231,
+        0.9972533418664555
+      ],
+      "raw": "runs\\routing_expanded_working_main_20261124_160944\\raw.jsonl",
+      "by_class": {
+        "billing_agent": {
+          "n": 40,
+          "correct": 40
+        },
+        "finops": {
+          "n": 40,
+          "correct": 38
+        },
+        "product_agent": {
+          "n": 40,
+          "correct": 40
+        },
+        "promotion_agent": {
+          "n": 40,
+          "correct": 40
+        },
+        "recommendation_agent": {
+          "n": 40,
+          "correct": 40
+        }
+      },
+      "by_style": {
+        "boundary": {
+          "n": 50,
+          "correct": 50
+        },
+        "colloquial": {
+          "n": 50,
+          "correct": 50
+        },
+        "direct": {
+          "n": 50,
+          "correct": 49
+        },
+        "memory": {
+          "n": 50,
+          "correct": 49
+        }
+      }
+    },
+    "paired": {
+      "corrected": 6,
+      "regressed": 1,
+      "unchanged": 193,
+      "exact_mcnemar_p": 0.125
+    },
+    "errors": {
+      "baseline": [
+        {
+          "id": "X007",
+          "query": "五天退款权益用掉以后，当年还能再用一次吗？",
+          "memory_context": "",
+          "business_label": "product_agent",
+          "style": "direct",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": false
+        },
+        {
+          "id": "X012",
+          "query": "机器关了咋还会扣云盘的钱，规则给我讲讲就行。",
+          "memory_context": "",
+          "business_label": "product_agent",
+          "style": "colloquial",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": false
+        },
+        {
+          "id": "X017",
+          "query": "退款那个五天，续过费还算不算？只想知道规定。",
+          "memory_context": "",
+          "business_label": "product_agent",
+          "style": "colloquial",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": false
+        },
+        {
+          "id": "X020",
+          "query": "买回来不满意怎么退？先给我说下统一政策。",
+          "memory_context": "",
+          "business_label": "product_agent",
+          "style": "colloquial",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": false
+        },
+        {
+          "id": "X104",
+          "query": "无需发朋友圈，我只想找能下单的优惠套餐。",
+          "memory_context": "",
+          "business_label": "recommendation_agent",
+          "style": "boundary",
+          "actual_next_agent": "promotion_agent",
+          "actual_finops": false
+        },
+        {
+          "id": "X115",
+          "query": "那计费模式选哪种划算？",
+          "memory_context": "用户需要临时扩容跑一周离线任务，尚未购买。",
+          "business_label": "recommendation_agent",
+          "style": "memory",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": true
+        },
+        {
+          "id": "X198",
+          "query": "先看看我的资源，哪些是不需要的？",
+          "memory_context": "用户刚说测试机开太多导致花费很高。",
+          "business_label": "finops",
+          "style": "memory",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": false
+        }
+      ],
+      "working": [
+        {
+          "id": "X163",
+          "query": "查查我账户有没有闲置ECS可以释放。",
+          "memory_context": "",
+          "business_label": "finops",
+          "style": "direct",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": false
+        },
+        {
+          "id": "X198",
+          "query": "先看看我的资源，哪些是不需要的？",
+          "memory_context": "用户刚说测试机开太多导致花费很高。",
+          "business_label": "finops",
+          "style": "memory",
+          "actual_next_agent": "billing_agent",
+          "actual_finops": false
+        }
+      ]
+    },
+    "repeat": {
+      "n": 40,
+      "correct": 40,
+      "decision_agreement": 40,
+      "raw": "runs\\routing_expanded_working_repeat_20261124_161104\\raw.jsonl"
+    }
+  },
+  "baseline_hashes_unchanged": 57,
+  "retrieval": {
+    "executed": 92,
+    "scheduled": 92,
+    "answerable_executed": 80,
+    "answerable_scheduled": 80,
+    "diagnostics_executed": 12,
+    "by_arm": {
+      "vector": {
+        "complete": 71,
+        "n": 80,
+        "rate": 0.8875,
+        "wilson_95": [
+          0.7998178190762713,
+          0.9396731305336952
+        ],
+        "by_category": {
+          "cross_document": {
+            "n": 26,
+            "complete": 20
+          },
+          "database": {
+            "n": 6,
+            "complete": 6
+          },
+          "network": {
+            "n": 9,
+            "complete": 9
+          },
+          "policy": {
+            "n": 11,
+            "complete": 11
+          },
+          "specification": {
+            "n": 17,
+            "complete": 15
+          },
+          "support": {
+            "n": 6,
+            "complete": 5
+          },
+          "troubleshooting": {
+            "n": 5,
+            "complete": 5
+          }
+        },
+        "by_document": {
+          "billing_and_refund_policy.md": {
+            "n": 18,
+            "complete": 17
+          },
+          "ecs_network_security.md": {
+            "n": 14,
+            "complete": 11
+          },
+          "ecs_product_info.md": {
+            "n": 28,
+            "complete": 23
+          },
+          "ecs_troubleshooting_guide.md": {
+            "n": 9,
+            "complete": 8
+          },
+          "rds_product_info.md": {
+            "n": 12,
+            "complete": 10
+          },
+          "ticket_and_support_guide.md": {
+            "n": 10,
+            "complete": 8
+          }
+        }
+      },
+      "hybrid": {
+        "complete": 74,
+        "n": 80,
+        "rate": 0.925,
+        "wilson_95": [
+          0.8458798391878072,
+          0.9651747507069949
+        ],
+        "by_category": {
+          "cross_document": {
+            "n": 26,
+            "complete": 21
+          },
+          "database": {
+            "n": 6,
+            "complete": 6
+          },
+          "network": {
+            "n": 9,
+            "complete": 9
+          },
+          "policy": {
+            "n": 11,
+            "complete": 11
+          },
+          "specification": {
+            "n": 17,
+            "complete": 17
+          },
+          "support": {
+            "n": 6,
+            "complete": 5
+          },
+          "troubleshooting": {
+            "n": 5,
+            "complete": 5
+          }
+        },
+        "by_document": {
+          "billing_and_refund_policy.md": {
+            "n": 18,
+            "complete": 17
+          },
+          "ecs_network_security.md": {
+            "n": 14,
+            "complete": 11
+          },
+          "ecs_product_info.md": {
+            "n": 28,
+            "complete": 26
+          },
+          "ecs_troubleshooting_guide.md": {
+            "n": 9,
+            "complete": 9
+          },
+          "rds_product_info.md": {
+            "n": 12,
+            "complete": 10
+          },
+          "ticket_and_support_guide.md": {
+            "n": 10,
+            "complete": 8
+          }
+        }
+      }
+    },
+    "paired": {
+      "corrected": 3,
+      "regressed": 0,
+      "unchanged": 77,
+      "exact_mcnemar_p": 0.25
+    },
+    "raw": "runs\\retrieval_expanded_uncapped_20261124_161941\\raw.jsonl",
+    "scope": "Strict predetermined evidence anchors plus predeclared graph property equivalence; no semantic LLM judge. Questions share facts; Wilson intervals are sample-description only, not production inference."
+  }
+}

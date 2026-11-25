@@ -1,0 +1,194 @@
+[
+  {
+    "id": "C001",
+    "query": "云服务器ECS的退款规则是什么？",
+    "expected_cache_index": 0,
+    "kind": "exact"
+  },
+  {
+    "id": "C002",
+    "query": "ECS云服务器退订的政策是什么？",
+    "expected_cache_index": 0,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C003",
+    "query": "介绍一下云服务器的退款规定。",
+    "expected_cache_index": 0,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C004",
+    "query": "我想了解ECS退钱有哪些规则。",
+    "expected_cache_index": 0,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C005",
+    "query": "退款要多久到账？",
+    "expected_cache_index": 1,
+    "kind": "exact"
+  },
+  {
+    "id": "C006",
+    "query": "退订审核通过后退款多久到？",
+    "expected_cache_index": 1,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C007",
+    "query": "退款一般几天能到账？",
+    "expected_cache_index": 1,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C008",
+    "query": "退款会在多长时间退回原支付账户？",
+    "expected_cache_index": 1,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C009",
+    "query": "你们的云计算架构师课程有效期是多久？",
+    "expected_cache_index": 2,
+    "kind": "exact"
+  },
+  {
+    "id": "C010",
+    "query": "买的云计算架构师课程可以看多久？",
+    "expected_cache_index": 2,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C011",
+    "query": "云计算高级架构师认证课程激活后有效多少天？",
+    "expected_cache_index": 2,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C012",
+    "query": "架构师课程购买后的学习有效期是多少？",
+    "expected_cache_index": 2,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C013",
+    "query": "VPC 专有网络怎么计费？",
+    "expected_cache_index": 3,
+    "kind": "exact"
+  },
+  {
+    "id": "C014",
+    "query": "专有网络VPC本身需要付费吗？",
+    "expected_cache_index": 3,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C015",
+    "query": "VPC网络的收费规则是什么？",
+    "expected_cache_index": 3,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C016",
+    "query": "介绍一下VPC及相关资源的计费。",
+    "expected_cache_index": 3,
+    "kind": "paraphrase"
+  },
+  {
+    "id": "C017",
+    "query": "帮我查最近的订单记录。",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C018",
+    "query": "我的服务器现在是什么状态？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C019",
+    "query": "推荐正在销售的GPU商品。",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C020",
+    "query": "生成一张ECS推广海报。",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C021",
+    "query": "我的资源闲置，怎么降配省钱？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C022",
+    "query": "ecs.c7.large最多能绑定几块网卡？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C023",
+    "query": "RDS主备节点应该部署在哪些可用区？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C024",
+    "query": "我能否把北京的EIP绑定到杭州实例？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C025",
+    "query": "同一账号今年已经用过五天退款权益，还能再次全额退款吗？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C026",
+    "query": "购买三个月的实例退订手续费具体多少？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C027",
+    "query": "退款已超过十个工作日仍没到账，该怎么办？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C028",
+    "query": "我的课程已经过期，能免费延期两年吗？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C029",
+    "query": "云服务器连接不上RDS怎么排查？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C030",
+    "query": "帮我查我的退款申请是否审核通过。",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C031",
+    "query": "我要关闭账号，数据能保留多久？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  },
+  {
+    "id": "C032",
+    "query": "GPU实例启动能用ESSD PL0吗？",
+    "expected_cache_index": null,
+    "kind": "not_covered"
+  }
+]

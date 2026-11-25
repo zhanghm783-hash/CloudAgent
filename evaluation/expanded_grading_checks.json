@@ -1,0 +1,6 @@
+{
+  "actual_Q006_projection_aliases_accepted": true,
+  "query_text_without_returned_rows_rejected": true,
+  "wrong_returned_pps_value_rejected": true,
+  "metric_labels_unchanged": true
+}

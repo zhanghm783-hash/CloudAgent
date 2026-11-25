@@ -1,0 +1,7 @@
+{
+  "answerable_graph_query_error_or_fallback": 14,
+  "answerable_no_graph_rows": 39,
+  "unknown_questions": 12,
+  "unknown_vector_nonempty": 12,
+  "cross_document_questions": 11
+}

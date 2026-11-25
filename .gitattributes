@@ -1,0 +1,4 @@
+# Preserve frozen fixtures and source hashes byte-for-byte.
+* -text
+*.png binary
+*.ico binary

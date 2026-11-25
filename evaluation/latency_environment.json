@@ -1,0 +1,10 @@
+{
+  "source_handler": "source_baseline/app/service/chat_service.py:stream_chat",
+  "source_endpoint": "source_baseline/app/router/chat.py:chat_endpoint",
+  "memory": "disabled, empty history in both arms",
+  "namespaces": "dedicated cache, document collection and Neo4j container",
+  "generation_max_tokens": 800,
+  "max_retries": 0,
+  "model": "qwen-plus",
+  "scope": "Original graph, router endpoint and stream handler in isolated harness; no Vue browser timing or production authentication"
+}
