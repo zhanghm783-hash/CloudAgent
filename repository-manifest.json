@@ -45,8 +45,8 @@
     },
     {
       "path": "docs/setup.md",
-      "bytes": 3059,
-      "sha256": "d2e71f559fe4a9a4bbf58389a3b26a1616090571b70239530064b2ff5a45d51e"
+      "bytes": 3584,
+      "sha256": "1a3a40edf0b9d51d6db1a7ec1522b5aad179d6a15b57db1c22c71ad295204c3e"
     },
     {
       "path": "evaluation/audit_expanded.py",
@@ -950,8 +950,8 @@
     },
     {
       "path": "frontend/src/App.vue",
-      "bytes": 15686,
-      "sha256": "52005a5d75c5893ae0aec3c0d08fdf95020749770f68a53e1f0b0f959f6a18ee"
+      "bytes": 17852,
+      "sha256": "da0f5a0168e0bf0b8d0d23e574a907f9e1a5750703c6a44c3f38e4fa76ccead3"
     },
     {
       "path": "frontend/src/assets/base.css",
@@ -1035,8 +1035,8 @@
     },
     {
       "path": "infra/compose.yml",
-      "bytes": 2582,
-      "sha256": "e006b854d99501d36ec4b680829b8018df91190dcdf7948b14d1daf033f1fe97"
+      "bytes": 2585,
+      "sha256": "6f827d42bdbfe8fc727231b5ce968257190135e7043443e58116bc0f1cae0374"
     },
     {
       "path": "NOTICE.md",

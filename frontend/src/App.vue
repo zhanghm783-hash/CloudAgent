@@ -93,9 +93,9 @@
             </div>
           </div>
 
-          <div 
-            v-for="(msg, index) in messages" 
-            :key="index"
+          <template v-for="(msg, index) in messages" :key="index">
+          <div
+            v-if="msg.role !== 'assistant' || msg.content"
             :class="['message-row', msg.role]"
           >
             <div :class="['msg-avatar', msg.role === 'user' ? 'user-avatar' : 'ai-avatar']">
@@ -103,11 +103,12 @@
             </div>
             <div class="message-bubble" v-html="renderMarkdown(msg.content)"></div>
           </div>
+          </template>
           
-          <div v-if="isLoading" class="message-row assistant">
+          <div v-if="isLoading && pendingSessionId === currentSessionId && !messages[messages.length - 1]?.content" class="message-row assistant">
              <div class="msg-avatar ai-avatar">AI</div>
              <div class="message-bubble loading">
-               <el-icon class="is-loading"><Loading /></el-icon> 正在思考与调用工具中...
+               <el-icon class="is-loading"><Loading /></el-icon> 正在处理，请稍候…
              </div>
           </div>
         </div>
@@ -138,7 +139,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, nextTick, onMounted } from 'vue'
+import { ref, computed, watch, nextTick, onMounted } from 'vue'
+import { ElMessage } from 'element-plus'
 import { Plus, ChatDotRound, Service, Position, Loading, Monitor, List, DataLine, Share } from '@element-plus/icons-vue'
 import { marked } from 'marked'
 
@@ -147,34 +149,72 @@ const inputQuery = ref('')
 const isLoading = ref(false)
 const messageListRef = ref<HTMLElement | null>(null)
 const currentSessionId = ref('session_default_1')
+const pendingSessionId = ref('')
+const storageKey = 'cloudagent:chat:user_1001:v1'
 
 interface Message {
   role: 'user' | 'assistant'
   content: string
 }
 
-const messages = ref<Message[]>([])
-
-const sessions = ref([
-  { id: 'session_default_1', name: '新对话' }
+interface Session {
+  id: string
+  name: string
+  messages: Message[]
+}
+const sessions = ref<Session[]>([
+  { id: 'session_default_1', name: '新对话', messages: [] }
 ])
+const messages = computed(() => sessions.value.find(s => s.id === currentSessionId.value)?.messages ?? [])
+const isSession = (value: unknown): value is Session => {
+  if (!value || typeof value !== 'object') return false
+  const s = value as Session
+  return typeof s.id === 'string' && !!s.id && typeof s.name === 'string' &&
+    Array.isArray(s.messages) && s.messages.every(m => m &&
+      (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
+}
 
-// 初始化
 onMounted(() => {
-  // 可以从 localStorage 恢复数据
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || 'null')
+    if (saved && Array.isArray(saved.sessions) && saved.sessions.length &&
+        saved.sessions.every(isSession) &&
+        new Set(saved.sessions.map((s: Session) => s.id)).size === saved.sessions.length) {
+      sessions.value = saved.sessions
+      currentSessionId.value = sessions.value.some(s => s.id === saved.currentSessionId)
+        ? saved.currentSessionId : sessions.value[0]!.id
+      scrollToBottom()
+    }
+  } catch (error) {
+    console.warn('Unable to restore chat history:', error)
+  }
 })
+let storageWarningShown = false
+watch([sessions, currentSessionId], () => {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({ sessions: sessions.value, currentSessionId: currentSessionId.value }))
+  } catch (error) {
+    console.warn('Unable to save chat history:', error)
+    if (!storageWarningShown) {
+      ElMessage.warning('聊天记录无法保存到浏览器，请检查存储空间或浏览器设置。')
+      storageWarningShown = true
+    }
+  }
+}, { deep: true })
 
 const createNewSession = () => {
-  const newId = `session_${Date.now()}`
-  sessions.value.unshift({ id: newId, name: '新对话' })
+  const newId = `session_${crypto.randomUUID()}`
+  sessions.value.unshift({ id: newId, name: '新对话', messages: [] })
   currentSessionId.value = newId
-  messages.value = []
+  inputQuery.value = ''
+  scrollToBottom()
 }
 
 const switchSession = (id: string) => {
   if (currentSessionId.value === id) return
   currentSessionId.value = id
-  messages.value = [] // 实际应从本地或后端拉取该 session 的历史
+  inputQuery.value = ''
+  scrollToBottom()
 }
 
 const renderMarkdown = (text: string) => {
@@ -196,21 +236,27 @@ const handleEnter = (e: KeyboardEvent) => {
 }
 
 const sendQuery = async (query: string) => {
-  if (!query.trim()) return
+  if (isLoading.value || !query.trim()) return
+
+  const sessionId = currentSessionId.value
+  const sessionMessages = messages.value
+  const session = sessions.value.find(s => s.id === sessionId)!
   
   const text = query.trim()
   inputQuery.value = ''
   
   // 添加用户消息
-  messages.value.push({ role: 'user', content: text })
+  if (!sessionMessages.length) session.name = text.slice(0, 20)
+  sessionMessages.push({ role: 'user', content: text })
   scrollToBottom()
   
   isLoading.value = true
+  pendingSessionId.value = sessionId
   
   // 预先创建一个空的助手消息，用于接收流式数据
   const assistantMessage: Message = { role: 'assistant', content: '' }
-  messages.value.push(assistantMessage)
-  const currentMsgIndex = messages.value.length - 1
+  sessionMessages.push(assistantMessage)
+  const currentMsgIndex = sessionMessages.length - 1
   
   try {
     // 调用 FastAPI 后端接口并使用 fetch 接收 SSE 流
@@ -222,7 +268,7 @@ const sendQuery = async (query: string) => {
       body: JSON.stringify({
         query: text,
         user_id: 'user_1001',
-        session_id: currentSessionId.value
+        session_id: sessionId
       })
     })
     
@@ -232,7 +278,6 @@ const sendQuery = async (query: string) => {
 
     const reader = response.body?.getReader()
     const decoder = new TextDecoder('utf-8')
-    isLoading.value = false // 开始接收流，关闭 loading 状态
 
     if (reader) {
       let buffer = ''
@@ -252,9 +297,9 @@ const sendQuery = async (query: string) => {
             
             try {
               const data = JSON.parse(dataStr)
-              if (data.content && messages.value[currentMsgIndex]) {
-                messages.value[currentMsgIndex].content += data.content
-                scrollToBottom()
+              if (data.content && sessionMessages[currentMsgIndex]) {
+                sessionMessages[currentMsgIndex].content += data.content
+                if (currentSessionId.value === sessionId) scrollToBottom()
               }
               if (data.done) {
                 // 流传输完成
@@ -268,12 +313,13 @@ const sendQuery = async (query: string) => {
     }
   } catch (error) {
     console.error('API Error:', error)
-    if (messages.value[currentMsgIndex]) {
-      messages.value[currentMsgIndex].content = '❌ 请求失败，请检查后端服务是否启动 (FastAPI port 5000)。'
+    if (sessionMessages[currentMsgIndex]) {
+      sessionMessages[currentMsgIndex].content = '❌ 请求失败，请检查后端服务是否启动 (FastAPI port 5000)。'
     }
   } finally {
     isLoading.value = false
-    scrollToBottom()
+    pendingSessionId.value = ''
+    if (currentSessionId.value === sessionId) scrollToBottom()
   }
 }
 </script>

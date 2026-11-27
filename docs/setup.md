@@ -31,6 +31,8 @@ Compose中的MySQL首次启动会执行`source_working/agent/database/init_mock_
 
 Milvus包含etcd与MinIO配套服务，配置参考[官方standalone部署文件](https://raw.githubusercontent.com/milvus-io/milvus/v2.6.5/deployments/docker/standalone/docker-compose.yml)。Neo4j启动时加载APOC。
 
+MinIO使用`milvusdb/minio:RELEASE.2024-12-18T13-15-44Z`，镜像地址采用[Milvus当前官方部署配置](https://github.com/milvus-io/milvus/blob/master/deployments/docker/standalone/docker-compose.yml)。
+
 ## 文档、图谱与FAQ
 
 ```bash
@@ -62,6 +64,8 @@ python scripts/run_api.py --host 127.0.0.1 --port 5000
 ```
 
 Vue页面使用演示用户`user_1001`。API响应以`content`发送分段正文，以`done`表示完成。
+
+聊天记录按会话保存在当前浏览器的`localStorage`中，支持切换与刷新后恢复；再次访问时使用同一浏览器和页面地址。回复期间可以切换会话，内容继续写回原会话，完成后可发送下一条消息。清除该站点的浏览器数据会移除本地记录。
 
 ## 常用检查
 
